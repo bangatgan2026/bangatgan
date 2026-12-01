@@ -1148,3 +1148,15 @@ body.gsOn{padding-bottom:44vh}
 #guideSheet .gsBody .prose h3{font-size:16px;margin:24px 0 10px;padding:8px 12px}
 
 @media(max-width:900px){.gnb{bottom:0;overflow-y:auto;-webkit-overflow-scrolling:touch}}
+
+/* 계산기 아래 해설(use-absorbed, *-guide): 소제목은 info 글과 같은 초록 띠, 강조는 금색, 문단 간격 넓힘 */
+section.use-absorbed h2, section[class$="-guide"] h2 {
+  font-size:18px;line-height:1.45;font-weight:800;color:#0E1320;
+  background-color:#9BE564;background-image:linear-gradient(90deg,rgba(255,255,255,.22),rgba(255,255,255,0));
+  border-radius:10px;margin:34px 0 14px;padding:11px 16px}
+section.use-absorbed h3, section[class$="-guide"] h3 {
+  font-size:16px;line-height:1.45;font-weight:800;color:#9BE564;margin:22px 0 8px}
+section.use-absorbed p, section[class$="-guide"] p,
+section.use-absorbed li, section[class$="-guide"] li {line-height:1.85;margin:0 0 10px}
+section.use-absorbed strong, section[class$="-guide"] strong,
+section.use-absorbed b, section[class$="-guide"] b {color:#F2D387}
