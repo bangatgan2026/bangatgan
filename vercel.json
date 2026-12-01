@@ -1,0 +1,764 @@
+{
+  "redirects": [
+    {
+      "source": "/bmr.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/calorie.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-age-basis.html",
+      "destination": "/info-age.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-anniversary-count.html",
+      "destination": "/info-dday.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-apt-tax-basis.html",
+      "destination": "/info-acquisition.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-area-types.html",
+      "destination": "/pyeong.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-baby-100-plan.html",
+      "destination": "/baby.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-baby.html",
+      "destination": "/baby.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-birth-zodiac.html",
+      "destination": "/birthday.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-birthday.html",
+      "destination": "/birthday.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-bmi-table.html",
+      "destination": "/info-bmi.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-bmr-age-decline.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-bmr-calculator-myth.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-bmr.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-bp-150.html",
+      "destination": "/info-bp.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-bp-lower.html",
+      "destination": "/info-bp.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-broker-jeonse-wolse.html",
+      "destination": "/broker.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-broker-rent.html",
+      "destination": "/broker.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-broker-vat.html",
+      "destination": "/info-broker-fee-rate.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-broker.html",
+      "destination": "/broker.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-business-days.html",
+      "destination": "/datecalc.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-buyhome.html",
+      "destination": "/info-acquisition.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-calorie-50m.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-calorie.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-car-acq-tax.html",
+      "destination": "/cartax.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-car-down.html",
+      "destination": "/car.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-car.html",
+      "destination": "/car.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-cartax-prepay.html",
+      "destination": "/cartax.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-cartax.html",
+      "destination": "/cartax.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-cashflow-system.html",
+      "destination": "/money.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-civil-period.html",
+      "destination": "/datecalc.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-compound-cycle.html",
+      "destination": "/compound.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-compound.html",
+      "destination": "/compound.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-date-routine.html",
+      "destination": "/date.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-date.html",
+      "destination": "/date.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-datecalc.html",
+      "destination": "/datecalc.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-dday-today.html",
+      "destination": "/dday.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-diet-plateau.html",
+      "destination": "/health.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-dsr.html",
+      "destination": "/ltv.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-estate.html",
+      "destination": "/estate.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-ev-cartax.html",
+      "destination": "/cartax.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-exam-dday.html",
+      "destination": "/dday.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-fasted-cardio.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-first-home-tax.html",
+      "destination": "/info-acquisition.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-freelancer-33.html",
+      "destination": "/insurance.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-gamblers-fallacy.html",
+      "destination": "/guide-odds.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-goal-dday.html",
+      "destination": "/dday.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-health.html",
+      "destination": "/health.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-healthy-buying.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-home-checklist.html",
+      "destination": "/estate.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-home-count-tax.html",
+      "destination": "/info-acquisition.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-home-extra-costs.html",
+      "destination": "/estate.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-inbody-key-numbers.html",
+      "destination": "/health.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-income-tax.html",
+      "destination": "/info-salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-independent-trial.html",
+      "destination": "/guide-odds.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-insurance.html",
+      "destination": "/insurance.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-interest-days.html",
+      "destination": "/datecalc.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-interest-tax.html",
+      "destination": "/savings.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-jeonse-deduction.html",
+      "destination": "/jeonse.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-jeonse-rate.html",
+      "destination": "/jeonse.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-jeonse.html",
+      "destination": "/jeonse.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-jobless.html",
+      "destination": "/info-salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lean-obesity.html",
+      "destination": "/info-bmi.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-leap-year.html",
+      "destination": "/info-age.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-life.html",
+      "destination": "/info.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-loan-rate.html",
+      "destination": "/loan.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-loan-term-interest.html",
+      "destination": "/loan.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-loan-term.html",
+      "destination": "/loan.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lottery-fund.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-auto-manual.html",
+      "destination": "/guide-odds.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-data-api.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-generator-prng.html",
+      "destination": "/lotto-gen.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-group-buy.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-online-buy.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-qr-check.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-ticket-care.html",
+      "destination": "/lotto-my.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto-unclaimed.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-lotto.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-low-bp.html",
+      "destination": "/info-bp.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-ltv-dsr-basics.html",
+      "destination": "/ltv.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-ltv-rate.html",
+      "destination": "/ltv.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-meal-allowance.html",
+      "destination": "/salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-medical-credit.html",
+      "destination": "/info-salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-military-date.html",
+      "destination": "/dday.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-minwage-2027.html",
+      "destination": "/info-salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-money.html",
+      "destination": "/money.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-multi-home-tax.html",
+      "destination": "/info-acquisition.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-nps-rate.html",
+      "destination": "/insurance.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-officetel-area.html",
+      "destination": "/pyeong.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-pension-credit.html",
+      "destination": "/money.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-pension.html",
+      "destination": "/money.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-pension720-vs-lotto.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-prepay.html",
+      "destination": "/prepay.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-protein-calc-mistakes.html",
+      "destination": "/health.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-purchase-budget.html",
+      "destination": "/estate.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-pyeong.html",
+      "destination": "/pyeong.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-raise-net.html",
+      "destination": "/salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-rehab-basic.html",
+      "destination": "/rehab-calc.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-rent-credit.html",
+      "destination": "/money.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-repay-methods.html",
+      "destination": "/loan.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-retire-1y.html",
+      "destination": "/retire.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-retire.html",
+      "destination": "/retire.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-retirement-pension.html",
+      "destination": "/money.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-same-area-feel.html",
+      "destination": "/pyeong.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-sarcopenia.html",
+      "destination": "/health.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-savings.html",
+      "destination": "/savings.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-sqm-to-pyeong.html",
+      "destination": "/pyeong.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-travel-timezone.html",
+      "destination": "/datecalc.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-us-lottery.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-utc-timezone.html",
+      "destination": "/datecalc.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-vat-oct.html",
+      "destination": "/vat.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-vat-split.html",
+      "destination": "/vat.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-vat-type.html",
+      "destination": "/vat.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-waist.html",
+      "destination": "/info-bmi.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-walk-60s.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-walk-effect.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-walk.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-water-intake-calc.html",
+      "destination": "/health.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-white-coat.html",
+      "destination": "/info-bp.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-yearend-plan.html",
+      "destination": "/info-salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-yearend.html",
+      "destination": "/info-salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/info-youth-future-savings.html",
+      "destination": "/savings.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-acquisition.html",
+      "destination": "/acquisition.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-age.html",
+      "destination": "/age.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-baby.html",
+      "destination": "/baby.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-birthday.html",
+      "destination": "/birthday.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-bmi.html",
+      "destination": "/bmi.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-bmr.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-bp.html",
+      "destination": "/bp.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-broker.html",
+      "destination": "/broker.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-calorie.html",
+      "destination": "/walk.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-car.html",
+      "destination": "/car.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-cartax.html",
+      "destination": "/cartax.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-compound.html",
+      "destination": "/compound.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-datecalc.html",
+      "destination": "/datecalc.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-dday.html",
+      "destination": "/dday.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-insurance.html",
+      "destination": "/insurance.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-jeonse.html",
+      "destination": "/jeonse.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-loan.html",
+      "destination": "/loan.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-lotto-gen.html",
+      "destination": "/lotto-gen.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-lotto-my.html",
+      "destination": "/lotto-my.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-lotto-stat.html",
+      "destination": "/lotto-stat.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-lotto-tax.html",
+      "destination": "/lotto-tax.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-lotto.html",
+      "destination": "/lotto.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-ltv.html",
+      "destination": "/ltv.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-prepay.html",
+      "destination": "/prepay.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-pyeong.html",
+      "destination": "/pyeong.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-retire.html",
+      "destination": "/retire.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-salary.html",
+      "destination": "/salary.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-savings.html",
+      "destination": "/savings.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-vat.html",
+      "destination": "/vat.html",
+      "permanent": true
+    },
+    {
+      "source": "/use-walk.html",
+      "destination": "/walk.html",
+      "permanent": true
+    }
+  ]
+}
