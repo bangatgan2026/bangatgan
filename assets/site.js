@@ -1177,6 +1177,7 @@ U.needDate = function(el, name){
       if (!it.t) return;
       var ts = String(it.t).split(",").map(function (x) { return x.trim(); });
       if (ts.indexOf(page) < 0) return;
+      if (it.href === page) return;  /* 자기 자신을 가리키는 글은 뺍니다 */
       posts.push({ it: it, i: i });
     });
   });
@@ -1271,6 +1272,7 @@ U.needDate = function(el, name){
         /* 이 계산기와 연결된 글(t)만 넣습니다. 연결 글이 없으면 목록 자체를 숨깁니다. */
         var ts = String(it.t || "").split(",").map(function (x) { return x.trim(); });
         if (ts.indexOf(page) < 0) return;
+        if (it.href === page) return;  /* 자기 자신을 가리키는 글은 뺍니다 */
         posts.push({ it: it, i: i });
       });
     });
@@ -1308,7 +1310,7 @@ U.needDate = function(el, name){
     var every = [];
     SECTIONS.forEach(function (s) {
       if (s.id !== "info") return;
-      s.items.forEach(function (it, i) { every.push({ it: it, i: i }); });
+      s.items.forEach(function (it, i) { if (it.href !== page) every.push({ it: it, i: i }); });
     });
     every.sort(function (a, b) {
       return a.it.d < b.it.d ? 1 : a.it.d > b.it.d ? -1 : a.i - b.i;
