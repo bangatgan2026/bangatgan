@@ -1483,3 +1483,5 @@ U.needDate = function(el, name){
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();
+
+;(function(){function mvFab(){var f=document.querySelector('.fab'),ft=document.querySelector('footer');if(f&&ft&&ft.parentNode&&f.nextSibling!==ft){ft.parentNode.insertBefore(f,ft);}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',mvFab);}else{mvFab();}setTimeout(mvFab,0);})();

@@ -210,7 +210,7 @@ footer{border-top:1px solid var(--edge);background:#0B0F1A;margin-top:40px}
 .crumb .here{color:var(--ink2);font-weight:650}
 
 /* ===== 떠 있는 버튼 ===== */
-.fab{position:fixed;right:24px;bottom:24px;z-index:45;display:flex;flex-direction:column;gap:10px}
+.fab{position:static;display:flex;flex-direction:column;gap:10px;align-items:flex-end;max-width:1180px;margin:16px auto 0;padding:0 16px}
 .fab button{width:74px;height:70px;border-radius:16px;background:#1F2A3E;border:1px solid #36435E;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
   box-shadow:0 12px 28px -10px rgba(0,0,0,.85);transition:.15s}
