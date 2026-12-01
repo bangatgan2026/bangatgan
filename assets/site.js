@@ -573,8 +573,8 @@ var U = {
       '<div class="fnote">' +
         '<a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a>' +
         '<a href="terms.html">이용약관</a><a href="contact.html">문의하기</a>' +
-        '<a href="https://blog.naver.com/qnssh_zmfrl" target="_blank" rel="noopener">운영자 블로그</a>' +
-        '<a href="https://www.youtube.com/@JapHakDaSik777" target="_blank" rel="noopener">유튜브</a>' +
+        '' +
+        '' +
         '<div style="margin-top:12px">계산 결과는 참고용 추정치입니다. 실제 금액은 개인의 조건과 관련 법령에 따라 달라질 수 있으므로, ' +
         '중요한 판단은 해당 기관이나 전문가의 확인을 거치시기 바랍니다.<br>' +
         '로또 관련 정보는 공개된 과거 당첨 결과이며, 다음 회차 결과와 관련이 없고 당첨을 보장하지 않습니다. 복권 구매는 만 19세 이상만 가능합니다. 도박 문제 상담은 국번 없이 1336입니다.</div>' +
