@@ -25,7 +25,8 @@ var SECTIONS = [
       { href: "compound.html",  name: "복리계산기",        desc: "매달 넣으면 얼마가 되는지" },
       { href: "vat.html",       name: "부가세 계산기",           desc: "공급가액과 합계금액을 갈라서" },
       { href: "cartax.html",    name: "자동차세 계산기",         desc: "배기량과 연식으로, 취득세까지" },
-      { href: "rehab-calc.html", name: "개인회생 변제금 계산기", desc: "월 가용소득과 변제 총액 추정" }
+      { href: "rehab-calc.html", name: "개인회생 변제금 계산기", desc: "월 가용소득과 변제 총액 추정" },
+      { href: "wedding.html", name: "결혼 예산 계산기", desc: "항목별 견적과 월 저축액" }
     ]
   },
   {
