@@ -57,6 +57,10 @@ aside.rail{position:sticky;top:calc(var(--head-h) + 24px)}
 .sidebox a.on{background:var(--card2);color:var(--gold);font-weight:700}
 .sidebox a.on::before{content:"";display:inline-block;width:3px;height:12px;background:var(--gold);
   border-radius:2px;margin-right:8px;vertical-align:-1px}
+/* 왼쪽 계산기 목록: 모든 항목 앞에 세로줄(현재 페이지는 금색, 나머지는 흐린 금색) */
+.sidebox:not(.chbox) a:not(.sub)::before{content:"";display:inline-block;width:3px;height:12px;background:rgba(245,185,66,.38);border-radius:2px;margin-right:8px;vertical-align:-1px}
+.sidebox:not(.chbox) a:not(.sub):hover::before{background:var(--gold)}
+.sidebox:not(.chbox) a.on::before{background:var(--gold)}
 
 /* ===== 카드 ===== */
 .card{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:22px;margin-bottom:16px}
