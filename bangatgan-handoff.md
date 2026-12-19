@@ -830,3 +830,22 @@ LOTTO_RAW 모양이 바뀌는 일이라 따로 잡고 해야 합니다.
 
 **이번 zip에는 로또 데이터 파일 2개가 들어 있습니다** (1242회를 넣어야 해서).
 다음부터는 다시 빼고 묶습니다.
+
+---
+
+## 2026-12-19 애드센스 재심사 대응 작업 기록
+
+**재신청 가능일: 2026-12-25 이후** (애드센스 사이트 화면: "사이트 검토 요청 가능 횟수가 모두 사용되어 2026년 12월 25일부터 다시 요청할 수 있습니다"). 그 전에는 요청 불가.
+
+한 일:
+- date.html, lotto-gen.html, lotto-my.html에 noindex,follow 추가, 사이트맵에서 제거.
+- 허브(health, money, estate, contact) 본문 보강, BMI 계산기 보강(대한비만학회 2024 지침 기준표·출처·확인일).
+- 해설 글 신규: info-retire-pay, info-insurance-rate, info-jeonse-conversion, info-prepay-switch, info-savings-tax, info-cartax-guide, info-ltv-limit, info-compound-rule, info-vat-invoice, info-pyeong-area (모두 공식 출처 확인, 확인일 2026-12-19 표기).
+- 계산기 15개 하단에 "기준·출처·확인일" 블록(src-note) 추가. jeonse.html 법정 상한 5.25%로 수정(기준금리 3.25% + 2%).
+- assets/site.js 정보나누기 items를 실제 글 위주로 정리: 계산기 페이지를 글처럼 보이게 한 항목 89개와 같은 글을 여러 제목으로 올린 중복 제거. info.html, index.html의 글 목록과 분류별 글 수도 실제 수치로 수정.
+- 결혼 예산 계산기(wedding.html) 추가. 평균 비용은 싣지 않고 사용자가 견적을 넣는 방식. CPA 버튼은 아직 없음(링크와 대가성 문구 확정 후 추가).
+
+주의할 점:
+- vercel.json redirects에 옛 슬러그가 많아서, 새 글 주소가 info-xxx.html 형태면 기존 리다이렉트와 겹칠 수 있다. 새 글을 만들기 전에 vercel.json의 source를 먼저 확인할 것. (이번에 info-retire.html 등이 계산기로 튕겨서 -pay, -rate 같은 새 이름으로 바꿈)
+- 정보나누기 글은 site.js의 id:"info" 섹션 items 맨 위에 한 줄 추가, t에 연결할 계산기를 적는다. 다른 섹션(money 등) items에 넣으면 메뉴가 깨진다.
+- 같은 글을 제목만 바꿔 여러 번 올리거나, 계산기 페이지를 글 항목으로 올리지 말 것.
