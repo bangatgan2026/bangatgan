@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4780941502348586" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1M0D88PL01"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-1M0D88PL01');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0E1320">
+<meta name="color-scheme" content="dark">
+<meta name="naver-site-verification" content="7ea0de7682fd50f2771c43ebd5a723369427b225" />
+<title>결혼 예산 계산기 · 항목별 견적과 월 저축액 | 참새방앗간</title>
+<meta name="description" content="결혼 준비 항목별 견적을 합산하고, 예산 대비 차이와 양가 분담액, 결혼 날짜까지 매달 모아야 할 금액을 계산합니다.">
+<link rel="canonical" href="https://bangatgan.kr/wedding.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="참새방앗간">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://bangatgan.kr/wedding.html">
+<meta property="og:title" content="결혼 예산 계산기 | 참새방앗간">
+<meta property="og:description" content="항목별 견적 합산, 양가 분담, 월 저축액 계산">
+<meta property="og:image" content="https://bangatgan.kr/images/og-money.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css?v=96">
+</head>
+<body data-section="money">
+<div class="wrap">
+  <aside class="side"></aside>
+  <main>
+    <h1 class="page-h">결혼 예산 계산기</h1>
+    <p class="page-lead">견적서에 적힌 금액을 항목별로 넣으면 총액, 예산과의 차이, 양가 분담액, 날짜까지 매달 모아야 할 돈을 계산합니다.</p>
+
+    <div class="card">
+      <h2>항목별 견적</h2>
+      <p class="sub">업체 견적서나 계약서에 적힌 금액을 넣으세요. 아직 모르는 항목은 0으로 두면 됩니다.</p>
+      <div class="row2">
+        <div class="field"><label for="venue">예식장 <span class="hint">대관료와 식대</span></label><div class="inbox"><input id="venue" inputmode="numeric" placeholder="0"><span class="unit">만원</span></div></div>
+        <div class="field"><label for="sdm">스튜디오·드레스·메이크업</label><div class="inbox"><input id="sdm" inputmode="numeric" placeholder="0"><span class="unit">만원</span></div></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="gift">예물·예단</label><div class="inbox"><input id="gift" inputmode="numeric" placeholder="0"><span class="unit">만원</span></div></div>
+        <div class="field"><label for="trip">신혼여행</label><div class="inbox"><input id="trip" inputmode="numeric" placeholder="0"><span class="unit">만원</span></div></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="home">신혼집 가전·가구</label><div class="inbox"><input id="home" inputmode="numeric" placeholder="0"><span class="unit">만원</span></div></div>
+        <div class="field"><label for="etc">기타 <span class="hint">청첩장, 한복, 이바지 등</span></label><div class="inbox"><input id="etc" inputmode="numeric" placeholder="0"><span class="unit">만원</span></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>예산과 일정</h2>
+      <div class="row2">
+        <div class="field"><label for="budget">목표 예산 <span class="hint">없으면 비워 두세요</span></label><div class="inbox"><input id="budget" inputmode="numeric" placeholder="예: 5,000"><span class="unit">만원</span></div></div>
+        <div class="field"><label for="saved">지금까지 모은 돈</label><div class="inbox"><input id="saved" inputmode="numeric" placeholder="0"><span class="unit">만원</span></div></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="months">결혼까지 남은 기간</label><div class="inbox"><input id="months" inputmode="numeric" placeholder="예: 12"><span class="unit">개월</span></div></div>
+        <div class="field"><label for="rate">적금 연이율 <span class="hint">없으면 0</span></label><div class="inbox"><input id="rate" inputmode="decimal" placeholder="0"><span class="unit">%</span></div></div>
+      </div>
+      <div class="field"><label for="share">한쪽이 부담하는 비율 <span class="hint">나머지는 상대 쪽이 부담</span></label><div class="inbox"><input id="share" inputmode="numeric" placeholder="50" value="50"><span class="unit">%</span></div></div>
+      <button class="btn" id="go">예산 계산</button>
+    </div>
+
+    <div id="out" hidden>
+      <div class="result">
+        <div class="lab" id="lab">결과</div>
+        <div class="big" id="big"></div>
+        <div class="note" id="note"></div>
+        <div class="kpi" id="kpi"></div>
+      </div>
+      <div class="card">
+        <h2>항목별 비중</h2>
+        <p class="sub" id="tsub"></p>
+        <table class="t"><tbody id="rows"></tbody></table>
+      </div>
+      <div class="card">
+        <h2>이어서 계산해 보기</h2>
+        <div class="next" id="nextTools"></div>
+      </div>
+    </div>
+
+  <section class="use-absorbed" style="max-width:860px;margin:32px auto 0;padding:0 16px;line-height:1.75">
+    <h2>결과를 읽는 법</h2>
+    <ul>
+      <li><b>견적 합계</b>는 입력한 여섯 항목의 합입니다. 업체 견적에 빠진 비용(부가세, 식대 추가 인원, 드레스 추가 요금 등)은 계약서의 추가금 조항을 읽고 기타 칸에 더해 두세요.</li>
+      <li><b>모자란 금액</b>은 견적 합계에서 지금까지 모은 돈을 뺀 값입니다. 이미 모은 돈이 더 많으면 0으로 표시합니다.</li>
+      <li><b>월 저축액</b>은 남은 기간 동안 매달 초에 같은 금액을 넣는다고 보고, 적금 연이율을 월복리로 반영해 거꾸로 구합니다. 이율을 0으로 두면 모자란 금액을 개월 수로 나눈 값입니다.</li>
+      <li><b>분담액</b>은 견적 합계에 비율을 곱한 값입니다. 실제로는 예식장은 한쪽, 신혼집은 다른 쪽처럼 항목별로 나누는 경우가 많으니 항목 단위로 따로 계산해 보셔도 됩니다.</li>
+    </ul>
+  </section>
+
+  <section class="wedding-guide" style="max-width:860px;margin:32px auto 0;padding:0 16px;line-height:1.75">
+    <h2>계산 공식</h2>
+    <p>견적 합계 = 예식장 + 스드메 + 예물·예단 + 신혼여행 + 가전·가구 + 기타</p>
+    <p>모자란 금액 = 견적 합계 − 지금까지 모은 돈</p>
+    <p>월 저축액 = 모자란 금액 × 월이율 ÷ [{(1 + 월이율)^개월수 − 1} × (1 + 월이율)] (월이율 = 연이율 ÷ 12, 이율이 0이면 모자란 금액 ÷ 개월수)</p>
+    <h2>계산 예시 (가상의 숫자이며 평균이 아닙니다)</h2>
+    <p>예식장 1,500만원, 스드메 400만원, 예물·예단 500만원, 신혼여행 500만원, 가전·가구 1,000만원, 기타 200만원이면 견적 합계는 4,100만원입니다. 지금까지 1,200만원을 모았다면 모자란 금액은 2,900만원입니다.</p>
+    <p>결혼까지 12개월이고 적금 이율을 0으로 두면 월 저축액은 2,900 ÷ 12 = 약 241.7만원입니다. 같은 조건에서 연 3%를 월복리로 반영하면 약 237.8만원으로 4만원가량 줄어듭니다. 양쪽이 반반 부담한다면 한쪽이 2,050만원씩 맡게 됩니다.</p>
+    <h2>알아 두면 좋은 기준</h2>
+    <ul>
+      <li>예식장과 결혼준비대행 업체는 계약 전에 해약 시 위약금 조항을 확인하세요. 공정거래위원회 표준약관에 기준이 있으니 아래 해설 글에서 정리했습니다.</li>
+      <li>견적은 업체마다, 시기마다 크게 다릅니다. 이 계산기는 평균 비용을 제시하지 않고 직접 받은 견적을 합산하는 도구입니다.</li>
+      <li>결혼을 앞두고 받는 축의금이나 부모님 지원은 입력하지 않았습니다. 확정된 금액이 있다면 지금까지 모은 돈에 더해 계산하세요.</li>
+    </ul>
+    <p>이 계산은 참고용입니다. 실제 비용과 계약 조건은 업체 견적서와 약관을 확인하세요.</p>
+    <h2>자주 묻는 질문</h2>
+    <p><strong>Q. 결혼 평균 비용은 얼마인가요?</strong><br>A. 이 계산기는 평균을 제시하지 않습니다. 지역과 규모에 따라 차이가 커서, 직접 받은 견적을 넣어 합산하도록 만들었습니다.</p>
+    <p><strong>Q. 월 저축액이 너무 크게 나오면 어떻게 하나요?</strong><br>A. 기간을 늘리거나 항목별 금액을 조정해 다시 계산해 보세요. 신혼집 가전·가구처럼 시기를 미룰 수 있는 항목을 빼면 부담이 줄어듭니다.</p>
+    <p><strong>Q. 입력한 금액이 저장되나요?</strong><br>A. 계산은 이용자의 브라우저 안에서만 이루어지고 서버로 보내지 않습니다. 주소창의 값은 같은 화면을 다시 열기 위한 것입니다.</p>
+  </section>
+  </main>
+  <aside class="rail"></aside>
+</div>
+<script src="assets/site.js?v=100"></script>
+<script>
+(function(){
+"use strict";
+var $=function(s){return document.querySelector(s);};
+function row(k,v,c){ return '<tr><td>'+k+(c?'<div class="c">'+c+'</div>':'')+'</td><td>'+v+'</td></tr>'; }
+function sumrow(k,v){ return '<tr class="sum"><td>'+k+'</td><td>'+v+'</td></tr>'; }
+var ids=['venue','sdm','gift','trip','home','etc'];
+var names={venue:'예식장',sdm:'스튜디오·드레스·메이크업',gift:'예물·예단',trip:'신혼여행',home:'신혼집 가전·가구',etc:'기타'};
+ids.concat(['budget','saved']).forEach(function(id){ U.comma($('#'+id)); });
+function run(){
+  if(!U.need($('#months'),'결혼까지 남은 기간')) return;
+  var vals={}, total=0;
+  ids.forEach(function(id){ vals[id]=U.man($('#'+id)); total+=vals[id]; });
+  if(total<=0){ U.toast('견적 금액을 한 항목 이상 입력하세요'); return; }
+  var budget=U.man($('#budget')), saved=U.man($('#saved'));
+  var months=Math.max(1,Math.round(Number($('#months').value)||1));
+  var rate=Number(String($('#rate').value).replace(/[^0-9.]/g,''))||0;
+  var share=Number($('#share').value); if(isNaN(share)||share<0) share=50; if(share>100) share=100;
+  var gap=Math.max(0,total-saved);
+  var r=rate/100/12, monthly;
+  if(gap===0) monthly=0;
+  else if(r===0) monthly=gap/months;
+  else monthly=gap*r/((Math.pow(1+r,months)-1)*(1+r));
+  var mine=total*share/100, other=total-mine;
+
+  $('#out').hidden=false;
+  $('#lab').textContent='견적 합계';
+  $('#big').textContent=U.manwon(total);
+  var note='모자란 금액은 '+U.manwon(gap)+'이고, '+months+'개월 동안 매달 약 '+U.manwon(monthly)+'씩 모으면 됩니다.';
+  if(budget>0){ var d=budget-total; note+=' 목표 예산 대비 '+(d>=0? U.manwon(d)+' 여유가 있습니다.' : U.manwon(-d)+' 초과입니다.'); }
+  $('#note').textContent=note;
+  $('#kpi').innerHTML=
+    '<div><b>'+U.manwon(gap)+'</b><span>모자란 금액</span></div>'+
+    '<div><b>'+U.manwon(monthly)+'</b><span>월 저축액</span></div>'+
+    '<div><b>'+U.manwon(mine)+'</b><span>한쪽 부담('+share+'%)</span></div>'+
+    '<div><b>'+U.manwon(other)+'</b><span>상대 쪽 부담</span></div>';
+  $('#tsub').textContent='입력한 견적 합계에서 각 항목이 차지하는 비율입니다.';
+  var html='<tr><th>항목</th><th>금액 (비중)</th></tr>';
+  ids.forEach(function(id){ if(vals[id]>0) html+='<tr><td>'+names[id]+'</td><td>'+U.manwon(vals[id])+' ('+Math.round(vals[id]/total*1000)/10+'%)</td></tr>'; });
+  html+='<tr class="sum"><td>견적 합계</td><td>'+U.manwon(total)+'</td></tr>';
+  html+='<tr><td>지금까지 모은 돈</td><td>'+U.manwon(saved)+'</td></tr>';
+  $('#rows').innerHTML=html;
+  $('#nextTools').innerHTML=
+    '<a href="savings.html"><b>적금이자계산기</b><span>모으는 동안 이자가 얼마나 붙는지</span></a>'+
+    '<a href="compound.html"><b>복리계산기</b><span>매달 넣는 돈이 불어나는 모습</span></a>'+
+    '<a href="salary.html"><b>연봉계산기</b><span>월 저축이 가능한 실수령액인지</span></a>';
+  var s={months:months,rate:rate,share:share,budget:budget,saved:saved}; ids.forEach(function(id){ s[id]=vals[id]; });
+  U.saveState(s);
+}
+$('#go').onclick=run;
+var st=U.loadState();
+if(st.months){
+  ids.concat(['budget','saved']).forEach(function(id){ if(st[id] && Number(st[id])) $('#'+id).value=(Number(st[id])/10000).toLocaleString(); });
+  $('#months').value=st.months; $('#rate').value=st.rate||''; $('#share').value=st.share||50; run();
+}
+})();
+</script>
+</body>
+</html>
