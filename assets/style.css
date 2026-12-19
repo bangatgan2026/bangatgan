@@ -1181,3 +1181,6 @@ section.use-absorbed b, section[class$="-guide"] b {color:#F2D387}
 .cpa-sub{text-align:center;font-size:13px;margin:9px 0 0;color:var(--dim)}
 .cpa-note{margin:12px 0 0;font-size:13px;line-height:1.6;color:var(--dim)}
 @media (max-width:640px){.cpa-box{padding:18px}.cpa-title{font-size:17px}.cpa-btn{font-size:17px;padding:18px 14px}}
+.cpa-img{display:block;margin:0 0 16px;border-radius:12px;overflow:hidden;line-height:0;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.cpa-img img{display:block;width:100%;height:auto;transition:transform .25s}
+.cpa-img:hover img{transform:scale(1.02)}
