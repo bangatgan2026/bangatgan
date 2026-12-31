@@ -225,8 +225,9 @@ footer{border-top:1px solid var(--edge);background:#0B0F1A;margin-top:40px}
 .fab #fabFav.act{background:#3A2F16;border-color:var(--gold)}
 .fab #fabFav.act svg{stroke:var(--gold);fill:var(--gold)}
 .fab #fabFav.act em{color:var(--gold)}
-/* 즐겨찾기(저장) 버튼: 화면 우측 하단에 항상 고정, 어두운 배경에서도 또렷하게 */
-.fab #fabFav{position:fixed;right:16px;bottom:20px;z-index:60;
+/* 우측 하단 고정 버튼 묶음: 즐겨찾기(금색, 아래) + 공유(남색, 위) */
+.fab #fabFav,.fab #fabShare{position:fixed;right:16px;z-index:60}
+.fab #fabFav{bottom:20px;
   background:var(--gold);border:1px solid var(--gold2);color:#1A1206;
   box-shadow:0 10px 26px -6px rgba(0,0,0,.75),0 0 0 3px rgba(227,183,91,.25)}
 .fab #fabFav:hover{background:var(--gold2);border-color:var(--gold2)}
@@ -235,10 +236,23 @@ footer{border-top:1px solid var(--edge);background:#0B0F1A;margin-top:40px}
 .fab #fabFav.act{background:var(--gold2);border-color:var(--gold2)}
 .fab #fabFav.act svg{stroke:#1A1206;fill:#1A1206}
 .fab #fabFav.act em{color:#1A1206}
+/* 공유: 밝은 파랑 테두리 + 흰 글씨로 금색과 구분 */
+.fab #fabShare{bottom:20px;
+  background:#1E4E8C;border:2px solid var(--bl);color:#FFFFFF;
+  box-shadow:0 10px 26px -6px rgba(0,0,0,.75),0 0 0 3px rgba(79,180,238,.25)}
+.fab #fabShare:hover{background:#2A62A8;border-color:#8FD0F5}
+.fab #fabShare svg{stroke:#FFFFFF}
+.fab #fabShare em{color:#FFFFFF;font-weight:800}
+/* 즐겨찾기 버튼이 있을 때만 공유 버튼을 그 위로 */
+.fab:has(#fabFav) #fabShare{bottom:100px}
 @media(max-width:900px){
-  .fab #fabFav{right:12px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:64px;height:60px}
-  /* 고정 즐겨찾기 버튼이 맨 아래 '맨 위로'·광고를 가리지 않도록 페이지 끝에 여백 */
-  body{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+  .fab #fabFav,.fab #fabShare{right:12px;width:60px;height:58px;border-radius:14px}
+  .fab #fabFav{bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+  .fab #fabShare{bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+  .fab:has(#fabFav) #fabShare{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+  .fab #fabFav em,.fab #fabShare em{font-size:9px}
+  /* 고정 버튼 두 개와 '맨 위로'·푸터가 겹치지 않도록 페이지 끝 여백 */
+  body{padding-bottom:calc(160px + env(safe-area-inset-bottom,0px))}
 }
 /* 로또 생성기 저장하기 버튼: 강조색 + 굵게 + 크게 */
 .savebar #btnSave{background:var(--gold);color:#1A1206;font-size:17px;font-weight:900;
