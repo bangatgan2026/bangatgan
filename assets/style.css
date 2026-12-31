@@ -237,6 +237,8 @@ footer{border-top:1px solid var(--edge);background:#0B0F1A;margin-top:40px}
 .fab #fabFav.act em{color:#1A1206}
 @media(max-width:900px){
   .fab #fabFav{right:12px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:64px;height:60px}
+  /* 고정 즐겨찾기 버튼이 맨 아래 '맨 위로'·광고를 가리지 않도록 페이지 끝에 여백 */
+  body{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 }
 /* 로또 생성기 저장하기 버튼: 강조색 + 굵게 + 크게 */
 .savebar #btnSave{background:var(--gold);color:#1A1206;font-size:17px;font-weight:900;
