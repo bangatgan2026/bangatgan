@@ -1190,14 +1190,15 @@ body.gsOn{padding-bottom:44vh}
 /* 계산기 아래 해설(use-absorbed, *-guide): 소제목은 info 글과 같은 초록 띠, 강조는 금색, 문단 간격 넓힘 */
 section.use-absorbed h2, section[class$="-guide"] h2 {
   font-size:18px;line-height:1.45;font-weight:800;color:#0F172A;
-  background-color:#EFF6FF;background-image:linear-gradient(90deg,rgba(37,99,235,.10),rgba(37,99,235,0));
+  background-color:#DBEAFE;background-image:none;
+  border:1px solid #93C5FD;border-left:4px solid #2563EB;
   border-radius:10px;margin:34px 0 14px;padding:11px 16px}
 section.use-absorbed h3, section[class$="-guide"] h3 {
   font-size:16px;line-height:1.45;font-weight:800;color:#1D4ED8;margin:22px 0 8px}
 section.use-absorbed p, section[class$="-guide"] p,
 section.use-absorbed li, section[class$="-guide"] li {line-height:1.85;margin:0 0 10px}
 section.use-absorbed strong, section[class$="-guide"] strong,
-section.use-absorbed b, section[class$="-guide"] b {color:#F2D387}
+section.use-absorbed b, section[class$="-guide"] b {color:#B45309}
 
 /* ===== 광고(CPA) 박스: 눈에 띄는 긴 버튼 ===== */
 .cpa-box{margin:24px 0;padding:22px;border:2px solid var(--gold);border-radius:16px;background:linear-gradient(180deg,rgba(245,185,66,.14),rgba(245,185,66,.05))}
@@ -1227,3 +1228,7 @@ section.use-absorbed b, section[class$="-guide"] b {color:#F2D387}
 .topbar .gnb a.on,.topbar .gitem.on > .glink{color:#FACC15}
 .topbar .gitem > .glink svg.cv{stroke:#CBD5E1}
 .topbar .menubtn svg{stroke:#FFFFFF}
+
+/* 흰 배경 강조 글씨: 흐린 금색 대신 진한 오렌지브라운 */
+.prose b, .prose strong, .prose h4 {color:#B45309}
+.prose h4{font-weight:800}
