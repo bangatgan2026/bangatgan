@@ -225,6 +225,24 @@ footer{border-top:1px solid var(--edge);background:#0B0F1A;margin-top:40px}
 .fab #fabFav.act{background:#3A2F16;border-color:var(--gold)}
 .fab #fabFav.act svg{stroke:var(--gold);fill:var(--gold)}
 .fab #fabFav.act em{color:var(--gold)}
+/* 즐겨찾기(저장) 버튼: 화면 우측 하단에 항상 고정, 어두운 배경에서도 또렷하게 */
+.fab #fabFav{position:fixed;right:16px;bottom:20px;z-index:60;
+  background:var(--gold);border:1px solid var(--gold2);color:#1A1206;
+  box-shadow:0 10px 26px -6px rgba(0,0,0,.75),0 0 0 3px rgba(227,183,91,.25)}
+.fab #fabFav:hover{background:var(--gold2);border-color:var(--gold2)}
+.fab #fabFav svg{stroke:#1A1206;fill:none}
+.fab #fabFav em{color:#1A1206;font-weight:800}
+.fab #fabFav.act{background:var(--gold2);border-color:var(--gold2)}
+.fab #fabFav.act svg{stroke:#1A1206;fill:#1A1206}
+.fab #fabFav.act em{color:#1A1206}
+@media(max-width:900px){
+  .fab #fabFav{right:12px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:64px;height:60px}
+}
+/* 로또 생성기 저장하기 버튼: 강조색 + 굵게 + 크게 */
+.savebar #btnSave{background:var(--gold);color:#1A1206;font-size:17px;font-weight:900;
+  padding:18px 18px;border:1px solid var(--gold2);
+  box-shadow:0 10px 24px -10px rgba(227,183,91,.75)}
+.savebar #btnSave:hover{background:var(--gold2)}
 
 /* ===== 안내 문구 ===== */
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:70;
