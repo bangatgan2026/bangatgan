@@ -12,219 +12,386 @@ gtag('js', new Date());
 gtag('config', 'G-1M0D88PL01');
 </script>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0E1320">
-<meta name="color-scheme" content="dark">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0F172A">
 <meta name="naver-site-verification" content="7ea0de7682fd50f2771c43ebd5a723369427b225" />
 <title>생활 계산기 모음 — 연봉·대출·로또 | 참새방앗간</title>
 <meta name="description" content="연봉계산기, 대출이자계산기, 만나이계산기, 평수 계산기, 로또당첨번호 조회까지. 자주 쓰는 생활 계산기를 한곳에 모았습니다.">
 <link rel="canonical" href="https://bangatgan.kr/">
+<meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="참새방앗간">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://bangatgan.kr/">
 <meta property="og:title" content="생활 계산기 무료 모음 | 참새방앗간">
 <meta property="og:description" content="연봉 실수령액부터 대출이자, 퇴직금, 평수, 로또까지!">
-<meta property="og:image" content="https://bangatgan.kr/images/og-home-2.jpg">
+<meta property="og:image" content="https://bangatgan.kr/assets/images/home/hero-sparrow-chill.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bangatgan.kr/assets/images/home/hero-sparrow-chill.jpg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=99">
-<style>@media(max-width:900px){.gnb{bottom:0;overflow-y:auto;-webkit-overflow-scrolling:touch}}</style>
+<style>
+:root{
+  --bg:#F4F8FC;--surface:#FFFFFF;--ink:#0F172A;--ink-2:#334155;--line:#CBD5E1;--line-strong:#94A3B8;
+  --blue:#2563EB;--blue-d:#1D4ED8;--gold:#FACC15;--gold-d:#CA8A04;--navy:#0F172A;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;
+  font-size:17px;line-height:1.58;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+
+/* 상단 바 */
+.topbar{background:var(--navy);color:#FFF}
+.topbar-inner{max-width:1400px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:900;letter-spacing:-.02em;color:#FFF;white-space:nowrap;text-decoration:none}
+.brand-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:40% 35%;border:2px solid var(--gold)}
+.top-pill{font-size:14px;font-weight:900;color:var(--navy);background:var(--gold);padding:5px 12px;border-radius:999px;white-space:nowrap}
+
+/* 히어로 */
+.hero-wrap{background:linear-gradient(125deg,#DCEEFF 0%,#E8F7F4 55%,#FFFFFF 100%);border-bottom:3px solid var(--blue)}
+.hero{max-width:1400px;margin:0 auto;padding:48px 24px 40px;display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
+.hero-visual{position:relative;width:100%}
+.hero-photo{position:relative;width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:3px solid #FFF;box-shadow:0 14px 34px rgba(37,99,235,.14);background:#DCEEFF}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block}
+.hero-tag{position:absolute;top:12px;left:12px;z-index:2;background:var(--gold);color:var(--navy);font-size:15px;font-weight:900;padding:7px 14px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.hero-text{text-align:center;max-width:580px;margin:0 auto;color:var(--navy)}
+@keyframes badgeFloat{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-7px) rotate(-4deg)}}
+.hero-pill{position:absolute;top:-32px;right:-14px;z-index:6;width:92px;height:92px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(145deg,#EF4444 0%,#DC2626 100%);color:#FFF;border-radius:50%;border:3px solid #FFF;box-shadow:0 10px 24px rgba(220,38,38,.34),0 4px 10px rgba(15,23,42,.14);animation:badgeFloat 3.2s ease-in-out infinite;line-height:1.15}
+.hero-pill strong{font-size:25px;font-weight:900;display:block;margin-bottom:2px}
+.hero-pill small{font-size:13.5px;font-weight:900;display:block;letter-spacing:-.02em}
+.hero h1{font-family:"Jua","Do Hyeon","Pretendard",sans-serif;font-size:clamp(44px,8.2vw,70px);font-weight:400;line-height:1.18;letter-spacing:-.02em;color:#FFF;margin:0 0 16px;word-break:keep-all;-webkit-text-stroke:8px var(--navy);paint-order:stroke fill;text-shadow:-3px -3px 0 var(--navy),3px -3px 0 var(--navy),-3px 3px 0 var(--navy),3px 3px 0 var(--navy),0 6px 14px rgba(15,23,42,.28)}
+.hero h1 em{font-style:normal;color:var(--gold);-webkit-text-stroke:8px var(--navy)}
+.hero p{font-size:18px;font-weight:800;line-height:1.62;color:var(--navy);margin:0 auto 20px;word-break:keep-all}
+.search-wrap{max-width:500px;margin:0 auto 16px;position:relative}
+.search-wrap input{width:100%;min-height:60px;padding:0 18px 0 52px;border-radius:16px;border:3px solid var(--blue);background:#FFF;color:var(--navy);font-family:inherit;font-size:18px;font-weight:800;outline:none;box-shadow:0 12px 26px rgba(15,23,42,.22)}
+.search-wrap svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--blue-d)}
+.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px;font-size:15px;font-weight:900;color:var(--navy)}
+.trust-row span{background:#FFF;border:1.5px solid var(--line);padding:5px 12px;border-radius:999px}
+
+/* 본문 */
+.wrap{max-width:1400px;margin:0 auto;padding:16px 20px calc(160px + var(--safe-b))}
+.section-divider{width:100%;max-width:760px;height:1px;margin:46px auto 10px;background:linear-gradient(90deg,rgba(148,163,184,0) 0%,rgba(148,163,184,.55) 28%,rgba(37,99,235,.45) 50%,rgba(148,163,184,.55) 72%,rgba(148,163,184,0) 100%);position:relative}
+.section-divider::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px var(--bg)}
+.section-head{text-align:center;margin:28px 0 22px}
+.section-head h2{font-size:28px;font-weight:900;letter-spacing:-.025em;margin:0 0 5px;color:var(--ink)}
+.section-head p{font-size:16px;font-weight:700;color:var(--ink-2);margin:0}
+
+/* TOP 4 */
+.top4{display:grid;grid-template-columns:1fr;gap:16px}
+.top-card{display:flex;flex-direction:column;border-radius:18px;border:2px solid var(--line-strong);background:var(--surface);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(15,23,42,.08);transition:transform .14s ease,border-color .14s ease}
+.top-card:hover{transform:translateY(-3px);border-color:var(--blue)}
+.top-thumb{position:relative;width:100%;aspect-ratio:2/1;overflow:hidden;border-bottom:2px solid var(--line)}
+.top-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.top-badge{position:absolute;top:10px;left:10px;font-size:14px;font-weight:900;padding:6px 13px;border-radius:999px;color:#FFF}
+.b-blue{background:#1D4ED8}.b-rose{background:#E11D48}.b-teal{background:#0F766E}.b-indigo{background:#4338CA}
+.top-body{padding:20px 16px 22px;text-align:center}
+.top-body h3{font-size:22px;font-weight:900;margin:0 0 8px;color:var(--ink);letter-spacing:-.02em}
+.top-body p{font-size:16px;font-weight:700;color:var(--ink-2);margin:0}
+
+/* 카테고리 탭 */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 0 16px}
+.tabs::-webkit-scrollbar{display:none}
+.tab-btn{flex:0 0 auto;min-height:50px;padding:0 20px;border-radius:999px;border:2.5px solid var(--line-strong);background:var(--surface);color:var(--ink);font-family:inherit;font-size:16.5px;font-weight:900;cursor:pointer}
+.tab-btn.active{background:var(--blue-d);color:#FFF;border-color:var(--blue-d);box-shadow:0 6px 16px rgba(29,78,216,.28)}
+
+/* 계산기 카드(가로형) */
+.grid{display:grid;grid-template-columns:1fr;gap:13px}
+.tool-item{display:flex;flex-direction:row;align-items:center;gap:20px;padding:16px 20px;border-radius:16px;background:var(--surface);border:2px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:0 4px 12px rgba(15,23,42,.05);transition:transform .14s ease,border-color .14s ease}
+.tool-item:hover{transform:translateY(-2px);border-color:var(--blue)}
+.tool-ico{flex-shrink:0;width:68px;height:68px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:38px;line-height:1;background:#EFF6FF}
+.cat-부동산 .tool-ico{background:#D1FAE5}.cat-건강 .tool-ico{background:#FFE4E6}.cat-날짜 .tool-ico{background:#EDE9FE}.cat-로또 .tool-ico{background:#FEF3C7}
+.tool-body{flex:1;min-width:0;text-align:center}
+.tool-body h3{margin:0 0 3px;font-size:19px;font-weight:900;letter-spacing:-.02em}
+.tool-body p{margin:0;font-size:14.5px;font-weight:700;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tool-arrow{flex-shrink:0;font-size:22px;font-weight:700;color:var(--line-strong);margin-left:4px}
+.tool-item.cat-금융{border-top:5px solid #2563EB}.tool-item.cat-부동산{border-top:5px solid #0F766E}
+.tool-item.cat-건강{border-top:5px solid #E11D48}.tool-item.cat-날짜{border-top:5px solid #7C3AED}
+.tool-item.cat-로또{border-top:5px solid #D97706}
+.empty-msg{display:none;text-align:center;font-size:16px;font-weight:800;color:var(--ink-2);padding:20px}
+
+/* 최근 글 */
+.post-list{display:grid;grid-template-columns:1fr;gap:12px}
+.post-card{display:block;padding:18px 20px;border-radius:14px;background:var(--surface);border:2px solid var(--line);border-left:6px solid var(--blue-d);text-decoration:none;color:var(--ink);text-align:center;box-shadow:0 4px 12px rgba(15,23,42,.04)}
+.post-card:hover{border-color:var(--blue)}
+.post-date{font-size:14.5px;font-weight:900;color:var(--blue);margin-bottom:5px}
+.post-card h3{font-size:18px;font-weight:800;margin:0;line-height:1.42;word-break:keep-all}
+
+/* 계산 기준 */
+.criteria{max-width:860px;margin:0 auto;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:22px 24px;line-height:1.75;color:var(--ink-2);font-size:16px;font-weight:600}
+.criteria h2{font-size:22px;font-weight:900;margin:0 0 10px;color:var(--ink)}
+.criteria a{color:var(--blue-d);font-weight:800}
+
+/* 푸터 */
+.footer{margin-top:42px;padding:24px 20px;background:var(--navy);color:#F1F5F9;border-radius:16px;text-align:center;font-size:15px;font-weight:600;line-height:1.65}
+.footer strong{color:var(--gold);font-weight:900}
+.footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin-top:10px}
+.footer nav a{color:#CBD5E1;font-weight:700;text-decoration:none}
+
+/* 떠 있는 버튼 (공유·맨 위로) */
+.fab{position:static;pointer-events:none}
+.fab button{pointer-events:auto;position:fixed;right:16px;z-index:60;width:74px;height:70px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;font-family:inherit}
+#fabShare{bottom:20px;background:#1E4E8C;border:2px solid #4FB4EE;color:#FFF;box-shadow:0 10px 26px -6px rgba(0,0,0,.75),0 0 0 3px rgba(79,180,238,.25)}
+#fabShare svg{width:24px;height:24px;stroke:#FFF;fill:none;stroke-width:2}
+#fabShare em{font-style:normal;font-size:12px;font-weight:800;color:#FFF}
+#fabTop{bottom:104px;background:#FFF;border:2px solid var(--line-strong);color:var(--navy);box-shadow:0 8px 20px -6px rgba(0,0,0,.45)}
+#fabTop svg{width:22px;height:22px;stroke:var(--navy);fill:none;stroke-width:2.2}
+#fabTop em{font-style:normal;font-size:12px;font-weight:800;color:var(--navy)}
+@media(max-width:900px){
+  .fab button{width:60px;height:58px;right:12px;border-radius:14px}
+  #fabShare{bottom:calc(20px + var(--safe-b))}
+  #fabTop{bottom:calc(88px + var(--safe-b))}
+  .fab button em{font-size:10px}
+}
+
+/* 반응형 */
+@media(min-width:640px){.top4{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:780px){
+  .hero{max-width:1120px;padding:64px 48px 64px 80px;grid-template-columns:1.06fr 1fr;gap:44px}
+  .hero-text{text-align:left;margin:0}
+  .hero-pill{top:-32px;right:-14px}
+  .search-wrap{margin:0 0 16px}
+  .trust-row{justify-content:flex-start}
+  .tabs{justify-content:center}
+}
+@media(min-width:1020px){.top4{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:779px){.hero-pill{top:-44px;right:-4px;width:84px;height:84px}.hero-visual{margin-top:18px}}
+</style>
 </head>
-<body data-section="">
+<body>
 
-<div class="wrap two">
-  <main>
-    <div class="hero">
-      <svg class="heroart" viewBox="0 0 900 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs>
-          <radialGradient id="glow" cx="50%" cy="50%">
-            <stop offset="0%" stop-color="#E3B75B" stop-opacity=".22"/>
-            <stop offset="100%" stop-color="#E3B75B" stop-opacity="0"/>
-          </radialGradient>
-          <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#3A4763"/><stop offset="100%" stop-color="#28324A"/>
-          </linearGradient>
-          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#2B3550"/><stop offset="100%" stop-color="#1E2739"/>
-          </linearGradient>
-          <radialGradient id="seed" cx="35%" cy="30%">
-            <stop offset="0%" stop-color="#FFE9A8"/><stop offset="60%" stop-color="#E3B75B"/>
-            <stop offset="100%" stop-color="#B4842A"/>
-          </radialGradient>
-        </defs>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <img class="brand-avatar" src="assets/images/home/hero-sparrow-chill.jpg" alt="참새방앗간 참새 마스코트">
+      참새방앗간
+    </a>
+    <div class="top-pill">bangatgan.kr</div>
+  </div>
+</header>
 
-        <!-- 방앗간 -->
-        <g class="mill">
-          <ellipse cx="720" cy="215" rx="120" ry="14" fill="#0A0E18" opacity=".55"/>
-          <rect x="648" y="132" width="146" height="76" rx="7" fill="url(#wall)"/>
-          <path d="M636 134 L721 84 L806 134 Z" fill="url(#roof)"/>
-          <rect x="700" y="160" width="42" height="48" rx="4" fill="#131A28"/>
-          <rect x="662" y="150" width="26" height="24" rx="4" fill="#131A28"/>
-          <rect x="754" y="150" width="26" height="24" rx="4" fill="#131A28"/>
-          <rect x="700" y="160" width="42" height="26" rx="3" fill="#E3B75B" opacity=".22"/>
-          <!-- 처마 아래 매달린 볍씨 다발 -->
-          <g class="sway">
-            <path d="M672 134 q6 16 2 30" stroke="#5A6B8C" stroke-width="2" fill="none"/>
-            <circle cx="673" cy="169" r="4" fill="url(#seed)"/>
-            <circle cx="679" cy="176" r="3.4" fill="url(#seed)"/>
-            <circle cx="667" cy="177" r="3.4" fill="url(#seed)"/>
-          </g>
-        </g>
-
-        <!-- 바닥에 흩어진 볍씨 -->
-        <g class="grains">
-          <circle cx="606" cy="212" r="4" fill="url(#seed)"/>
-          <circle cx="626" cy="218" r="3.2" fill="url(#seed)"/>
-          <circle cx="588" cy="219" r="3" fill="url(#seed)"/>
-          <circle cx="646" cy="213" r="3.4" fill="url(#seed)"/>
-        </g>
-        <circle cx="720" cy="150" r="150" fill="url(#glow)"/>
-
-        <!-- 참새 -->
-        <g class="sparrow" style="transform-box:fill-box">
-          <g class="bob">
-            <!-- 물고 가는 볍씨 -->
-            <circle class="carry" cx="30" cy="4" r="5" fill="url(#seed)"/>
-            <!-- 꼬리 -->
-            <path d="M-16 2 L-30 -5 L-28 6 Z" fill="#7A6142"/>
-            <!-- 몸통 -->
-            <ellipse cx="0" cy="0" rx="17" ry="12.5" fill="#A98457"/>
-            <path d="M-14 -4 q14 -9 27 -2 q-13 5 -27 2z" fill="#C9A374"/>
-            <!-- 배 -->
-            <ellipse cx="2" cy="5" rx="12" ry="7" fill="#E4D2B4"/>
-            <!-- 날개 -->
-            <path class="wing" d="M-4 -3 q13 -19 24 -6 q-11 9 -24 6z" fill="#8A6B45"/>
-            <!-- 머리 -->
-            <circle cx="15" cy="-6" r="9.5" fill="#A98457"/>
-            <path d="M8 -12 q7 -6 15 -1 q-8 -2 -15 1z" fill="#5E4A31"/>
-            <circle cx="19" cy="-8" r="2.1" fill="#15100A"/>
-            <circle cx="19.7" cy="-8.7" r=".7" fill="#fff"/>
-            <!-- 부리 -->
-            <path d="M24 -5 L32 -3 L24 -1 Z" fill="#E3B75B"/>
-          </g>
-        </g>
-      </svg>
-
-      <div class="herotext">
-        <div class="lab">하루에 꼭 한 번은 필요한</div>
-        <h1 class="big">생활 계산기 모음</h1>
-        <div class="note">월급에서 얼마가 빠져나가는지, 대출 이자가 얼마인지, 내 나이가 만으로 몇인지,
-          이번 주 로또 번호가 뭐였는지. 여기저기 찾아다니지 않고 여기서 끝냅니다.</div>
-        <div class="sig">그냥 지나치지 못하는 곳, <b>참새방앗간</b></div>
+<section class="hero-wrap">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>내 돈·생활 계산,<br><em>10초 만에 끝.</em></h1>
+      <p>그냥 지나치지 못하는 알짜 계산기와 생활 도구.<br>연봉·결혼·대출·부동산·로또까지 한 곳에서 끝내세요.</p>
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input id="qInput" type="search" placeholder="예: 연봉, 대출, 결혼, 평수, 로또" autocomplete="off" enterkeyhint="search" aria-label="계산기 검색">
+      </div>
+      <div class="trust-row">
+        <span>✓ 서버 저장 0%</span>
+        <span>✓ PC·모바일 무료</span>
       </div>
     </div>
+    <div class="hero-visual">
+      <span class="hero-pill"><strong>2027</strong><small>공식기준<br>반영</small></span>
+      <div class="hero-photo">
+        <span class="hero-tag">계산은 내가 할게, 쉬어요!</span>
+        <img src="assets/images/home/sparrow-loop.webp" alt="눈 깜짝하고 동전 돌리며 다리 까딱하는 참새 마스코트">
+      </div>
+    </div>
+  </div>
+</section>
 
-    <div class="card">
-      <h2>금융계산기</h2>
-      <p class="sub">돈이 걸린 계산은 한 번 더 확인하는 게 좋습니다. 결과 아래에 왜 그렇게 나오는지 설명을 붙였습니다.</p>
-      <div class="toolgrid">
-        <a href="salary.html"><b>연봉계산기</b><span>공제 항목별로 얼마씩 빠지는지</span></a>
-        <a href="car.html"><b>차량할부계산기</b><span>월 납입금과 총 비용</span></a>
-        <a href="loan.html"><b>대출이자계산기</b><span>상환 방식 세 가지 비교</span></a>
-        <a href="retire.html"><b>퇴직금계산기</b><span>입사일과 퇴사일만 넣으면</span></a>
-        <a href="savings.html"><b>적금이자계산기</b><span>세금 떼고 만기에 받는 돈</span></a>
-        <a href="insurance.html"><b>4대보험 계산기</b><span>근로자와 회사 부담액</span></a>
-        <a href="prepay.html"><b>중도상환수수료 계산기</b><span>미리 갚을 때 드는 돈</span></a>
-        <a href="jeonse.html"><b>전월세 전환율 계산기</b><span>전세와 월세 바꿔보기</span></a>
-        <a href="compound.html"><b>복리계산기</b><span>매달 넣으면 얼마가 되는지</span></a>
-        <a href="vat.html"><b>부가세 계산기</b><span>공급가액과 합계금액 분리</span></a>
-        <a href="cartax.html"><b>자동차세 계산기</b><span>배기량과 연식으로</span></a>
-        <a href="rehab-calc.html"><b>개인회생 변제금 계산기</b><span>월 가용소득과 변제 총액 추정</span></a>
-        <a href="wedding.html"><b>결혼 예산 계산기</b><span>견적 합산과 월 저축액</span></a>
-      </div>
-    </div>
+<main class="wrap">
+  <div class="section-head">
+    <h2>가장 많이 찾는 TOP 4</h2>
+    <p>카드를 누르면 해당 계산기 페이지로 바로 이동해요</p>
+  </div>
 
-    <div class="card">
-      <h2>부동산</h2>
-      <p class="sub">집을 사려면 집값 말고도 돈이 듭니다. 세금과 수수료까지 미리 더해 보세요.</p>
-      <div class="toolgrid">
-        <a href="pyeong.html"><b>평수 계산기</b><span>제곱미터와 평을 서로 바꾸기</span></a>
-        <a href="acquisition.html"><b>취득세 계산기</b><span>집 살 때 내는 세금</span></a>
-        <a href="ltv.html"><b>주택담보대출 계산기</b><span>LTV와 DSR로 얼마까지</span></a>
-        <a href="broker.html"><b>부동산 중개수수료 계산기</b><span>법정 상한요율로 계산</span></a>
-      </div>
-    </div>
+  <section class="top4">
+    <a class="top-card" href="salary.html">
+      <div class="top-thumb"><img src="assets/images/home/t-salary.jpg" alt="연봉 실수령 계산기"><span class="top-badge b-blue">인기 1위</span></div>
+      <div class="top-body"><h3>연봉 실수령 계산기</h3><p>공제 항목별 월 실수령액 확인</p></div>
+    </a>
+    <a class="top-card" href="wedding.html">
+      <div class="top-thumb"><img src="assets/images/home/t-wedding.jpg" alt="결혼 예산 계산기"><span class="top-badge b-rose">웨딩</span></div>
+      <div class="top-body"><h3>결혼 예산 계산기</h3><p>견적 합산과 월 저축액 계산</p></div>
+    </a>
+    <a class="top-card" href="car.html">
+      <div class="top-thumb"><img src="assets/images/home/t-car.jpg" alt="차량 할부 계산기"><span class="top-badge b-teal">자동차</span></div>
+      <div class="top-body"><h3>차량 할부 계산기</h3><p>월 납입금과 총 비용 비교</p></div>
+    </a>
+    <a class="top-card" href="rehab-calc.html">
+      <div class="top-thumb"><img src="assets/images/home/t-rehab.jpg" alt="개인회생 변제금 계산기"><span class="top-badge b-indigo">2027 기준</span></div>
+      <div class="top-body"><h3>개인회생 변제금</h3><p>월 가용소득과 변제 총액 추정</p></div>
+    </a>
+  </section>
 
-    <div class="card">
-      <h2>건강계산기</h2>
-      <p class="sub">공개된 학회 기준과 공식에 따른 참고용 계산입니다. 진단이 아닙니다.</p>
-      <div class="toolgrid">
-        <a href="bmi.html"><b>BMI 계산기</b><span>대한비만학회 기준으로 확인</span></a>
-        <a href="walk.html"><b>운동별 칼로리 계산기</b><span>하루 필요량과 운동 소모량 한 번에</span></a>
-        <a href="bp.html"><b>혈압 계산기</b><span>어느 구간에 속하는지</span></a>
-      </div>
-    </div>
+  <div class="section-divider" aria-hidden="true"></div>
 
-    <div class="card">
-      <h2>날짜계산기</h2>
-      <p class="sub">계산기를 여러 개 오갈 필요 없이, 한 번 넣으면 필요한 답을 모아서 보여줍니다.</p>
-      <div class="toolgrid">
-        <a href="birthday.html"><b>생년월일 계산기</b><span>나이·띠·별자리·학교 연도·다음 생일</span></a>
-        <a href="age.html"><b>만나이계산기</b><span>오늘 기준으로 몇 살인지 바로 확인</span></a>
-        <a href="dday.html"><b>디데이계산기</b><span>남은 날과 지나온 날</span></a>
-        <a href="datecalc.html"><b>날짜 더하기·빼기 계산기</b><span>며칠 뒤가 언제인지</span></a>
-        <a href="baby.html"><b>아기 100일 계산기</b><span>백일상과 돌잔치 날짜</span></a>
-      </div>
-    </div>
+  <div class="section-head">
+    <h2>전체 계산기 · 생활 도구</h2>
+    <p id="cntText">카테고리별로 골라 보세요</p>
+  </div>
+  <div class="tabs" id="tabRow"></div>
+  <section class="grid" id="toolGrid"></section>
+  <div class="empty-msg" id="emptyMsg">검색어와 맞는 계산기가 없습니다. 다른 단어로 찾아보세요.</div>
 
-    <div class="card">
-      <h2>로또</h2>
-      <p class="sub">역대 당첨번호와 등수별 당첨금을 봅니다. 통계는 다음 회차와 관련이 없습니다.</p>
-      <div class="toolgrid">
-        <a href="lotto.html"><b>로또당첨번호 조회</b><span>회차별 번호와 1등부터 5등까지</span></a>
-        <a href="lotto-gen.html"><b>로또번호 생성기</b><span>포함·제외 번호를 정해서</span></a>
-        <a href="lotto-stat.html"><b>로또번호 통계</b><span>출현 횟수와 미출현 기간</span></a>
-        <a href="lotto-my.html"><b>내 로또번호 저장</b><span>저장해 두면 자동으로 대조</span></a>
-        <a href="lotto-tax.html"><b>로또 당첨금 계산기</b><span>세금 떼고 얼마를 받는지</span></a>
-      </div>
-    </div>
-    <div class="card">
-      <h2>이 사이트의 계산 기준</h2>
-      <div class="prose">
-        <p>세율, 요율, 건강 기준처럼 해마다 바뀌는 숫자는 국세청, 법제처, 각 공단과 학회의 공개 자료를 직접 확인한 뒤 적고, 해설 글과 계산기 아래에 출처와 확인일을 남깁니다. 입력한 값은 이용자의 브라우저 안에서만 계산되고 서버로 보내지 않습니다. 운영 원칙은 <a href="about.html">사이트 소개</a>에서, 오류 제보는 <a href="contact.html">문의하기</a>에서 받습니다.</p>
-      </div>
-    </div>
-      <div class="card recentposts">
-      <h2>최근에 올린 글</h2>
-      <p class="sub">계산기 결과를 읽는 법과 기준을 정리한 글입니다. <a href="info.html">글 전체 보기</a></p>
-      <div class="postlist">
-        <a class="post" href="info-influenza-2026-2027.html">
-          <div class="pmeta">2026.12.21</div>
-          <b>2026-2027절기 독감 유행 현황과 무료 예방접종 대상·기간 정리 (65세 이상, 임신부, 14세 이하)</b>
-          <span>질병관리청 2026년 12월 11일 발표 기준 독감 입원환자 1,738명과 65세 이상 비중 68.4%, 의사환자 분율 지표의 뜻, 무료 예방접종 대상과 2027년 4월 30일까지의 기간, 예방 수칙을 정리했습니다.</span>
-        </a>
-        <a class="post" href="info-cold-illness-guide.html">
-          <div class="pmeta">2026.12.21</div>
-          <b>한랭질환 저체온증·동상 구분과 응급처치, 지난 겨울 환자 364명 중 65세 이상 57.4%</b>
-          <span>질병관리청 2026년 12월 1일 발표 기준 한랭질환 응급실감시체계 운영 기간, 지난 절기 환자 364명과 추정 사망자 14명, 저체온증과 동상의 증상 구분, 응급처치와 하지 말아야 할 행동을 정리했습니다.</span>
-        </a>
-        <a class="post" href="info-minimum-wage-2027.html">
-          <div class="pmeta">2026.12.21</div>
-          <b>2027년 최저임금 시급 10,700원, 월 환산 2,236,300원과 내 월급이 기준 이상인지 확인하는 법</b>
-          <span>2027년 적용 최저임금 시간급 10,700원, 일급 85,600원, 월 환산액 2,236,300원(209시간)을 고용노동부 고시 기준으로 정리하고, 2026년과의 비교, 주휴수당 구조, 월급을 시급으로 바꿔 확인하는 방법을 계산 예시로 풀었습니다.</span>
-        </a>
-        <a class="post" href="info-medical-expense-credit-2026.html">
-          <div class="pmeta">2026.12.21</div>
-          <b>연말정산 의료비 세액공제 계산법: 총급여 3% 문턱, 700만원 한도, 안경·보청기·실손보험금 처리</b>
-          <span>소득세법 제59조의4 기준으로 의료비 세액공제의 3% 문턱과 15% 공제율, 일반 가족 연 700만원 한도, 본인·65세 이상 한도 없음, 안경 연 50만원, 실손보험금 제외 처리를 가상 사례 계산과 함께 정리했습니다.</span>
-        </a>
-        <a class="post" href="info-basic-pension-2026.html">
-          <div class="pmeta">2026.12.21</div>
-          <b>기초연금 선정기준액 2026년 기준과 2027년 달라지는 점, 소득인정액 계산 구조</b>
-          <span>2026년 기초연금 선정기준액 단독 247만원·부부 395.2만원, 기준연금액 349,700원, 소득평가액과 재산의 소득환산 구조, 직역연금 제외 요건과 신청 방법을 정부24 안내 기준으로 정리했습니다.</span>
-        </a>
-      </div>
-    </div>
-  </main>
+  <div class="section-divider" aria-hidden="true"></div>
 
-  <aside class="rail">
-  </aside>
+  <div class="section-head">
+    <h2>최근에 올린 글</h2>
+    <p>계산기 결과를 읽는 법과 기준을 정리한 글입니다. <a href="info.html">글 전체 보기</a></p>
+  </div>
+  <section class="post-list">
+    <a class="post-card" href="info-influenza-2026-2027.html">
+      <div class="post-date">2026.12.21</div>
+      <h3>2026-2027절기 독감 유행 현황과 무료 예방접종 대상·기간 정리 (65세 이상, 임신부, 14세 이하)</h3>
+    </a>
+    <a class="post-card" href="info-cold-illness-guide.html">
+      <div class="post-date">2026.12.21</div>
+      <h3>한랭질환 저체온증·동상 구분과 응급처치, 지난 겨울 환자 364명 중 65세 이상 57.4%</h3>
+    </a>
+    <a class="post-card" href="info-minimum-wage-2027.html">
+      <div class="post-date">2026.12.21</div>
+      <h3>2027년 최저임금 시급 10,700원, 월 환산 2,236,300원과 내 월급이 기준 이상인지 확인하는 법</h3>
+    </a>
+    <a class="post-card" href="info-medical-expense-credit-2026.html">
+      <div class="post-date">2026.12.21</div>
+      <h3>연말정산 의료비 세액공제 계산법: 총급여 3% 문턱, 700만원 한도, 안경·보청기·실손보험금 처리</h3>
+    </a>
+    <a class="post-card" href="info-basic-pension-2026.html">
+      <div class="post-date">2026.12.21</div>
+      <h3>기초연금 선정기준액 2026년 기준과 2027년 달라지는 점, 소득인정액 계산 구조</h3>
+    </a>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <section class="criteria">
+    <h2>이 사이트의 계산 기준</h2>
+    <p>세율, 요율, 건강 기준처럼 해마다 바뀌는 숫자는 국세청, 법제처, 각 공단과 학회의 공개 자료를 직접 확인한 뒤 적고, 해설 글과 계산기 아래에 출처와 확인일을 남깁니다. 입력한 값은 이용자의 브라우저 안에서만 계산되고 서버로 보내지 않습니다. 운영 원칙은 <a href="about.html">사이트 소개</a>에서, 오류 제보는 <a href="contact.html">문의하기</a>에서 받습니다.</p>
+  </section>
+
+  <footer class="footer">
+    <p><strong>참새방앗간 (bangatgan.kr)</strong> · 입력한 값은 브라우저 안에서만 계산되고 서버로 보내지 않습니다.</p>
+    <p>계산 결과는 참고용 추정치입니다. 실제 금액은 개인의 조건과 관련 법령에 따라 달라질 수 있습니다.</p>
+    <nav>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="contact.html">문의하기</a>
+    </nav>
+  </footer>
+</main>
+
+<div class="fab">
+  <button id="fabShare" type="button" title="공유">
+    <svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7M12 15V3M8 7l4-4 4 4"/></svg>
+    <em>공유</em>
+  </button>
+  <button id="fabTop" type="button" title="맨 위로">
+    <svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg>
+    <em>맨 위로</em>
+  </button>
 </div>
 
-<script src="assets/site.js?v=100"></script>
+<script>
+const TOOLS = [
+  { cat: "금융", name: "연봉계산기", desc: "공제 항목별로 얼마씩 빠지는지", url: "salary.html" },
+  { cat: "금융", name: "차량할부계산기", desc: "월 납입금과 총 비용", url: "car.html" },
+  { cat: "금융", name: "대출이자계산기", desc: "상환 방식 세 가지 비교", url: "loan.html" },
+  { cat: "금융", name: "퇴직금계산기", desc: "입사일과 퇴사일만 넣으면 끝", url: "retire.html" },
+  { cat: "금융", name: "적금이자계산기", desc: "세금 떼고 만기에 받는 돈", url: "savings.html" },
+  { cat: "금융", name: "4대보험 계산기", desc: "근로자와 회사 부담액", url: "insurance.html" },
+  { cat: "금융", name: "중도상환수수료 계산기", desc: "미리 갚을 때 드는 돈", url: "prepay.html" },
+  { cat: "금융", name: "전월세 전환율 계산기", desc: "전세와 월세 바꿔보기", url: "jeonse.html" },
+  { cat: "금융", name: "복리계산기", desc: "매달 넣으면 얼마가 되는지", url: "compound.html" },
+  { cat: "금융", name: "부가세 계산기", desc: "공급가액과 합계금액 분리", url: "vat.html" },
+  { cat: "금융", name: "자동차세 계산기", desc: "배기량과 연식으로 계산", url: "cartax.html" },
+  { cat: "금융", name: "개인회생 변제금 계산기", desc: "월 가용소득과 변제 총액 추정", url: "rehab-calc.html" },
+  { cat: "금융", name: "결혼 예산 계산기", desc: "견적 합산과 월 저축액", url: "wedding.html" },
+  { cat: "부동산", name: "평수 계산기", desc: "제곱미터와 평을 서로 바꾸기", url: "pyeong.html" },
+  { cat: "부동산", name: "취득세 계산기", desc: "집 살 때 내는 세금", url: "acquisition.html" },
+  { cat: "부동산", name: "주택담보대출 계산기", desc: "LTV와 DSR로 얼마까지", url: "ltv.html" },
+  { cat: "부동산", name: "부동산 중개수수료", desc: "법정 상한요율로 계산", url: "broker.html" },
+  { cat: "건강", name: "BMI 계산기", desc: "대한비만학회 기준으로 확인", url: "bmi.html" },
+  { cat: "건강", name: "운동별 칼로리 계산기", desc: "하루 필요량과 운동 소모량", url: "walk.html" },
+  { cat: "건강", name: "혈압 계산기", desc: "어느 구간에 속하는지", url: "bp.html" },
+  { cat: "날짜", name: "생년월일 계산기", desc: "나이·띠·별자리·다음 생일", url: "birthday.html" },
+  { cat: "날짜", name: "만나이계산기", desc: "오늘 기준으로 몇 살인지", url: "age.html" },
+  { cat: "날짜", name: "디데이계산기", desc: "남은 날과 지나온 날", url: "dday.html" },
+  { cat: "날짜", name: "날짜 더하기·빼기", desc: "며칠 뒤가 언제인지", url: "datecalc.html" },
+  { cat: "날짜", name: "아기 100일 계산기", desc: "백일상과 돌잔치 날짜", url: "baby.html" },
+  { cat: "로또", name: "로또당첨번호 조회", desc: "회차별 번호와 등수별 당첨금", url: "lotto.html" },
+  { cat: "로또", name: "로또번호 생성기", desc: "포함·제외 번호를 정해서", url: "lotto-gen.html" },
+  { cat: "로또", name: "로또번호 통계", desc: "출현 횟수와 미출현 기간", url: "lotto-stat.html" },
+  { cat: "로또", name: "내 로또번호 저장", desc: "저장해 두면 자동 대조", url: "lotto-my.html" },
+  { cat: "로또", name: "로또 당첨금 계산기", desc: "세금 떼고 얼마를 받는지", url: "lotto-tax.html" }
+];
+const CATS = ["전체", "금융", "부동산", "건강", "날짜", "로또"];
+const ICONS = {
+  "연봉계산기":"💵","차량할부계산기":"🚗","대출이자계산기":"🏦","퇴직금계산기":"💼","적금이자계산기":"🐷",
+  "4대보험 계산기":"🛡️","중도상환수수료 계산기":"💳","전월세 전환율 계산기":"🔑","복리계산기":"📈",
+  "부가세 계산기":"🧾","자동차세 계산기":"🚘","개인회생 변제금 계산기":"⚖️","결혼 예산 계산기":"💍",
+  "평수 계산기":"📐","취득세 계산기":"🏠","주택담보대출 계산기":"🏡","부동산 중개수수료":"🤝",
+  "BMI 계산기":"📏","운동별 칼로리 계산기":"🔥","혈압 계산기":"🫀",
+  "생년월일 계산기":"🎉","만나이계산기":"🎂","디데이계산기":"⏳","날짜 더하기·빼기":"📅","아기 100일 계산기":"👶",
+  "로또당첨번호 조회":"🏆","로또번호 생성기":"🎲","로또번호 통계":"📊","내 로또번호 저장":"🔖","로또 당첨금 계산기":"💰"
+};
+let activeCat = "전체";
+let query = "";
+
+function renderTabs(){
+  const row = document.getElementById("tabRow");
+  row.innerHTML = CATS.map(c => `<button type="button" class="tab-btn ${c===activeCat?"active":""}" data-c="${c}">${c === "로또" ? "로또 도구" : c}</button>`).join("");
+  row.querySelectorAll(".tab-btn").forEach(b => b.addEventListener("click", () => {
+    activeCat = b.dataset.c; renderTabs(); renderTools();
+  }));
+}
+function filtered(){
+  const q = query.trim().toLowerCase();
+  return TOOLS.filter(t => {
+    if (activeCat !== "전체" && t.cat !== activeCat) return false;
+    if (q && !(t.name + " " + t.desc + " " + t.cat).toLowerCase().includes(q)) return false;
+    return true;
+  });
+}
+function renderTools(){
+  const list = filtered();
+  document.getElementById("cntText").textContent = `${activeCat === "로또" ? "로또 도구" : activeCat} · ${list.length}개 항목`;
+  document.getElementById("toolGrid").innerHTML = list.map(t => `
+    <a class="tool-item cat-${t.cat}" href="${t.url}">
+      <span class="tool-ico">${ICONS[t.name] || "🧮"}</span>
+      <div class="tool-body"><h3>${t.name}</h3><p>${t.desc}</p></div>
+      <span class="tool-arrow">›</span>
+    </a>`).join("");
+  document.getElementById("emptyMsg").style.display = list.length ? "none" : "block";
+}
+
+const qInput = document.getElementById("qInput");
+qInput.addEventListener("input", e => { query = e.target.value; renderTools(); });
+qInput.addEventListener("keydown", e => {
+  if (e.key !== "Enter") return;
+  e.preventDefault();
+  query = qInput.value; renderTools();
+  const first = document.querySelector("#toolGrid .tool-item");
+  if (first) {
+    document.getElementById("toolGrid").scrollIntoView({ behavior: "smooth", block: "start" });
+    qInput.blur();
+  }
+});
+
+document.getElementById("fabTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+document.getElementById("fabShare").addEventListener("click", async () => {
+  const data = { title: "참새방앗간 생활 계산기 모음", text: "연봉·대출·로또까지 한 곳에서 계산", url: "https://bangatgan.kr/" };
+  try {
+    if (navigator.share) { await navigator.share(data); return; }
+    await navigator.clipboard.writeText(data.url);
+    alert("주소를 복사했습니다. 붙여넣기로 공유하세요.");
+  } catch (err) { /* 사용자가 공유를 취소한 경우 */ }
+});
+
+renderTabs();
+renderTools();
+</script>
 </body>
 </html>

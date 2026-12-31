@@ -232,10 +232,10 @@ function fmt(v){ return Math.round(v).toLocaleString(); }
 function buildChips(){
   var h='';
   GROUPS.forEach(function(gr){
-    h+='<div style="width:100%;font-size:13px;color:#8A94AD;margin-top:6px;">'+gr.g+'</div>';
+    h+='<div style="width:100%;font-size:13px;color:#64748B;margin-top:6px;">'+gr.g+'</div>';
     gr.items.forEach(function(it){
       var on=it.k===cur.k;
-      h+='<button type="button" data-k="'+it.k+'" style="padding:9px 14px;border-radius:999px;border:1px solid '+(on?'#3B6CFF':'#2A3350')+';background:'+(on?'#3B6CFF':'#161D2E')+';color:'+(on?'#FFFFFF':'#CFD6E6')+';font-size:14px;font-weight:'+(on?'700':'500')+';cursor:pointer;">'+it.n+'</button>';
+      h+='<button type="button" data-k="'+it.k+'" style="padding:9px 14px;border-radius:999px;border:1px solid '+(on?'#3B6CFF':'#CBD5E1')+';background:'+(on?'#3B6CFF':'#FFFFFF')+';color:'+(on?'#FFFFFF':'#334155')+';font-size:14px;font-weight:'+(on?'700':'500')+';cursor:pointer;">'+it.n+'</button>';
     });
   });
   $('#chips').innerHTML=h;

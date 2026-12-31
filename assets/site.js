@@ -807,7 +807,7 @@ U.needDate = function(el, name){
     "info-bmi.html": '<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8"/><path d="M12 8v4"/>',
     "loan.html": '<path d="M4 20V10l8-6 8 6v10z"/><path d="M9 20v-6h6v6"/><path d="M12 9v2"/>',
     "salary.html": '<path d="M4 18l6-6 4 4 6-8"/><path d="M15 8h5v5"/>',
-    "salary.html": '<path d="M4 3v8a3 3 0 003 3v7"/><path d="M7 3v6"/><path d="M10 3v8a3 3 0 01-3 3"/><path d="M18 3c-2 2-3 5-3 8h3v10"/>',
+    "salary.html": '<path d="M3 7h15a3 3 0 013 3v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M3 7l12-3v3"/><circle cx="16.5" cy="14" r="1.4"/>',
     "cartax.html": '<path d="M3 15l2-6h14l2 6"/><path d="M3 15h18v4H3z"/><circle cx="7" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',
     "jeonse.html": '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/>',
     "cartax.html": '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
