@@ -42,6 +42,7 @@ gtag('config', 'G-1M0D88PL01');
 html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
   font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;
   font-size:17px;line-height:1.58;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{word-break:keep-all;overflow-wrap:break-word}
 a{color:inherit}
 
 /* 상단 바 */
@@ -71,7 +72,8 @@ a{color:inherit}
 .search-wrap input{width:100%;min-height:60px;padding:0 18px 0 52px;border-radius:16px;border:3px solid var(--blue);background:#FFF;color:var(--navy);font-family:inherit;font-size:18px;font-weight:800;outline:none;box-shadow:0 12px 26px rgba(15,23,42,.22)}
 .search-wrap svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--blue-d)}
 .trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px;font-size:15px;font-weight:900;color:var(--navy)}
-.trust-row span{background:#FFF;border:1.5px solid var(--line);padding:5px 12px;border-radius:999px}
+.trust-row button{font-family:inherit;font-size:15px;font-weight:900;color:var(--navy);background:#FFF;border:1.5px solid var(--line);padding:6px 14px;border-radius:999px;cursor:pointer}
+.trust-row button:hover{border-color:var(--blue)}
 
 /* 본문 */
 .wrap{max-width:1400px;margin:0 auto;padding:16px 20px calc(160px + var(--safe-b))}
@@ -94,7 +96,7 @@ a{color:inherit}
 .top-body p{font-size:16px;font-weight:700;color:var(--ink-2);margin:0}
 
 /* 카테고리 탭 */
-.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 0 16px}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:4px 0 16px}
 .tabs::-webkit-scrollbar{display:none}
 .tab-btn{flex:0 0 auto;min-height:50px;padding:0 20px;border-radius:999px;border:2.5px solid var(--line-strong);background:var(--surface);color:var(--ink);font-family:inherit;font-size:16.5px;font-weight:900;cursor:pointer}
 .tab-btn.active{background:var(--blue-d);color:#FFF;border-color:var(--blue-d);box-shadow:0 6px 16px rgba(29,78,216,.28)}
@@ -112,6 +114,8 @@ a{color:inherit}
 .tool-item.cat-금융{border-top:5px solid #2563EB}.tool-item.cat-부동산{border-top:5px solid #0F766E}
 .tool-item.cat-건강{border-top:5px solid #E11D48}.tool-item.cat-날짜{border-top:5px solid #7C3AED}
 .tool-item.cat-로또{border-top:5px solid #D97706}
+.cat-head{grid-column:1/-1;margin:14px 0 0;padding:4px 2px 8px;border-bottom:2px solid var(--line-strong)}
+.cat-head h3{margin:0;font-size:19px;font-weight:900;color:var(--ink)}
 .empty-msg{display:none;text-align:center;font-size:16px;font-weight:800;color:var(--ink-2);padding:20px}
 
 /* 최근 글 */
@@ -138,14 +142,10 @@ a{color:inherit}
 #fabShare{bottom:20px;background:#1E4E8C;border:2px solid #4FB4EE;color:#FFF;box-shadow:0 10px 26px -6px rgba(0,0,0,.75),0 0 0 3px rgba(79,180,238,.25)}
 #fabShare svg{width:24px;height:24px;stroke:#FFF;fill:none;stroke-width:2}
 #fabShare em{font-style:normal;font-size:12px;font-weight:800;color:#FFF}
-#fabTop{bottom:104px;background:#FFF;border:2px solid var(--line-strong);color:var(--navy);box-shadow:0 8px 20px -6px rgba(0,0,0,.45)}
-#fabTop svg{width:22px;height:22px;stroke:var(--navy);fill:none;stroke-width:2.2}
-#fabTop em{font-style:normal;font-size:12px;font-weight:800;color:var(--navy)}
 @media(max-width:900px){
-  .fab button{width:60px;height:58px;right:12px;border-radius:14px}
+  .fab button{width:50px;height:50px;right:12px;border-radius:14px}
   #fabShare{bottom:calc(20px + var(--safe-b))}
-  #fabTop{bottom:calc(88px + var(--safe-b))}
-  .fab button em{font-size:10px}
+    .fab button em{font-size:10px}
 }
 
 /* 반응형 */
@@ -156,7 +156,6 @@ a{color:inherit}
   .hero-pill{top:-32px;right:-14px}
   .search-wrap{margin:0 0 16px}
   .trust-row{justify-content:flex-start}
-  .tabs{justify-content:center}
 }
 @media(min-width:1020px){.top4{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:779px){.hero-pill{top:-44px;right:-4px;width:84px;height:84px}.hero-visual{margin-top:18px}}
@@ -179,7 +178,7 @@ a{color:inherit}
   <div class="hero">
     <div class="hero-text">
       <h1>내 돈·생활 계산,<br><em>10초 만에 끝.</em></h1>
-      <p>그냥 지나치지 못하는 알짜 계산기와 생활 도구.<br>연봉·결혼·대출·부동산·로또까지 한 곳에서 끝내세요.</p>
+      <p>생활 속 필수 계산기 30개.<br>검색 한 번으로 10초 만에 끝.</p>
       <div class="search-wrap">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
           <circle cx="11" cy="11" r="7"></circle>
@@ -187,9 +186,12 @@ a{color:inherit}
         </svg>
         <input id="qInput" type="search" placeholder="예: 연봉, 대출, 결혼, 평수, 로또" autocomplete="off" enterkeyhint="search" aria-label="계산기 검색">
       </div>
-      <div class="trust-row">
-        <span>✓ 서버 저장 0%</span>
-        <span>✓ PC·모바일 무료</span>
+      <div class="trust-row" id="kwRow">
+        <button type="button" data-kw="연봉">#연봉</button>
+        <button type="button" data-kw="결혼">#결혼비용</button>
+        <button type="button" data-kw="장기렌트">#장기렌트</button>
+        <button type="button" data-kw="개인회생">#개인회생</button>
+        <button type="button" data-kw="로또">#로또</button>
       </div>
     </div>
     <div class="hero-visual">
@@ -290,16 +292,12 @@ a{color:inherit}
     <svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7M12 15V3M8 7l4-4 4 4"/></svg>
     <em>공유</em>
   </button>
-  <button id="fabTop" type="button" title="맨 위로">
-    <svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg>
-    <em>맨 위로</em>
-  </button>
-</div>
+  </div>
 
 <script>
 const TOOLS = [
   { cat: "금융", name: "연봉계산기", desc: "공제 항목별로 얼마씩 빠지는지", url: "salary.html" },
-  { cat: "금융", name: "차량할부계산기", desc: "월 납입금과 총 비용", url: "car.html" },
+  { cat: "금융", name: "차량할부계산기", desc: "월 납입금과 총 비용", url: "car.html", kw: "장기렌트 리스 렌트카" },
   { cat: "금융", name: "대출이자계산기", desc: "상환 방식 세 가지 비교", url: "loan.html" },
   { cat: "금융", name: "퇴직금계산기", desc: "입사일과 퇴사일만 넣으면 끝", url: "retire.html" },
   { cat: "금융", name: "적금이자계산기", desc: "세금 떼고 만기에 받는 돈", url: "savings.html" },
@@ -353,19 +351,26 @@ function filtered(){
   const q = query.trim().toLowerCase();
   return TOOLS.filter(t => {
     if (activeCat !== "전체" && t.cat !== activeCat) return false;
-    if (q && !(t.name + " " + t.desc + " " + t.cat).toLowerCase().includes(q)) return false;
+    if (q && !(t.name + " " + t.desc + " " + t.cat + " " + (t.kw || "")).toLowerCase().includes(q)) return false;
     return true;
   });
 }
 function renderTools(){
   const list = filtered();
   document.getElementById("cntText").textContent = `${activeCat === "로또" ? "로또 도구" : activeCat} · ${list.length}개 항목`;
-  document.getElementById("toolGrid").innerHTML = list.map(t => `
+  const card = t => `
     <a class="tool-item cat-${t.cat}" href="${t.url}">
       <span class="tool-ico">${ICONS[t.name] || "🧮"}</span>
       <div class="tool-body"><h3>${t.name}</h3><p>${t.desc}</p></div>
       <span class="tool-arrow">›</span>
-    </a>`).join("");
+    </a>`;
+  const grouped = activeCat === "전체" && !query.trim();
+  document.getElementById("toolGrid").innerHTML = grouped
+    ? CATS.slice(1).map(c => {
+        const items = list.filter(t => t.cat === c);
+        return items.length ? `<div class="cat-head"><h3>${c === "로또" ? "로또 도구" : c}</h3></div>` + items.map(card).join("") : "";
+      }).join("")
+    : list.map(card).join("");
   document.getElementById("emptyMsg").style.display = list.length ? "none" : "block";
 }
 
@@ -382,7 +387,6 @@ qInput.addEventListener("keydown", e => {
   }
 });
 
-document.getElementById("fabTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 document.getElementById("fabShare").addEventListener("click", async () => {
   const data = { title: "참새방앗간 생활 계산기 모음", text: "연봉·대출·로또까지 한 곳에서 계산", url: "https://bangatgan.kr/" };
   try {
@@ -391,6 +395,11 @@ document.getElementById("fabShare").addEventListener("click", async () => {
     alert("주소를 복사했습니다. 붙여넣기로 공유하세요.");
   } catch (err) { /* 사용자가 공유를 취소한 경우 */ }
 });
+
+document.querySelectorAll("#kwRow button").forEach(b => b.addEventListener("click", () => {
+  qInput.value = b.dataset.kw; query = b.dataset.kw; renderTools();
+  document.getElementById("toolGrid").scrollIntoView({ behavior: "smooth", block: "start" });
+}));
 
 renderTabs();
 renderTools();

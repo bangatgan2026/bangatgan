@@ -486,16 +486,14 @@ var U = {
   {
     document.body.appendChild(h(
       '<div class="fab">' +
-        (item ? '<button id="fabFav" title="즐겨찾기"><svg viewBox="0 0 24 24">' +
-          '<path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8L3.5 9.7l5.9-.9z"/></svg>' +
-          '<em>즐겨찾기</em></button>' : '') +
+        (item ? '<button id="fabFav" title="홈 화면 추가"><svg viewBox="0 0 24 24">' +
+          '<path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 002 2h10a2 2 0 002-2v-5"/></svg>' +
+          '<em>홈 화면 추가</em></button>' : '') +
         '<button id="fabShare" title="공유"><svg viewBox="0 0 24 24">' +
           '<path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7M12 15V3M8 7l4-4 4 4"/></svg>' +
           '<em>공유</em></button>' +
         '<button id="fabBack" title="이전 페이지"><svg viewBox="0 0 24 24">' +
           '<path d="M15 6l-6 6 6 6"/></svg><em>이전</em></button>' +
-        '<button id="fabTop" title="맨 위로"><svg viewBox="0 0 24 24">' +
-          '<path d="M6 15l6-6 6 6"/></svg><em>맨 위로</em></button>' +
       '</div>'
     ));
 
@@ -504,24 +502,35 @@ var U = {
       if (favBtn) favBtn.classList.toggle("act", U.store.get("favs", []).indexOf(page) > -1);
     }
     syncFav();
+    var deferredInstall = null;
+    window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferredInstall = e; });
+    window.addEventListener("appinstalled", function () { deferredInstall = null; U.toast("홈 화면에 추가했습니다"); });
+    /* 설치 팝업을 지원하는 브라우저는 바로 띄우고, 그 밖의 환경은 방법을 안내합니다 */
+    function showInstallGuide() {
+      var old = document.getElementById("sharebox");
+      if (old) old.remove();
+      var box = document.createElement("div");
+      box.id = "sharebox";
+      box.className = "sharebox";
+      box.innerHTML =
+        '<div class="sbin">' +
+          '<h3>홈 화면에 추가하기</h3>' +
+          '<p>아이폰 사파리: 공유 버튼 → "홈 화면에 추가"</p>' +
+          '<p>아이폰·안드로이드 네이버 앱: 메뉴 → "홈 화면에 추가"</p>' +
+          '<div class="sbbtn"><button class="btn sm" id="sbClose2">닫기</button></div>' +
+        '</div>';
+      document.body.appendChild(box);
+      box.onclick = function (e) { if (e.target === box) box.remove(); };
+      document.getElementById("sbClose2").onclick = function () { box.remove(); };
+    }
     if (favBtn) favBtn.onclick = function () {
-      var favs = U.store.get("favs", []), i = favs.indexOf(page);
-      if (i > -1) {
-        favs.splice(i, 1);
-        U.store.set("favs", favs);
-        U.toast("자주 쓰는 것에서 뺐습니다");
-        U.track("favorite_remove", { tool: (item ? item.name : page) });
-      } else {
-        favs.push(page);
-        U.store.set("favs", favs);
-        U.toast("왼쪽 '자주 쓰는 것'에 담았습니다");
-        U.track("favorite_add", { tool: (item ? item.name : page) });
+      U.track("home_add_click", { tool: (item ? item.name : page) });
+      if (deferredInstall) {
+        deferredInstall.prompt();
+        deferredInstall.userChoice.then(function () { deferredInstall = null; }).catch(function () {});
+        return;
       }
-      syncFav(); renderFav();
-      /* 저장이 안 되는 환경이면 알려 줍니다 */
-      if (U.store.get("favs", null) === null) {
-        U.toast("이 브라우저에서는 저장되지 않습니다");
-      }
+      showInstallGuide();
     };
 
     document.getElementById("fabShare").onclick = function () {
@@ -579,11 +588,6 @@ var U = {
         U.toast(ok ? "복사했습니다" : "주소를 길게 눌러 직접 복사해 주세요");
       };
     }
-    document.getElementById("fabTop").onclick = function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      document.documentElement.scrollTop = 0;
-      document.body.scrollTop = 0;
-    };
     document.getElementById("fabBack").onclick = function () {
       if (history.length > 1) history.back();
       else location.href = sec ? sec.home : "index.html";

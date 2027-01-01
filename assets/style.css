@@ -1232,3 +1232,7 @@ section.use-absorbed b, section[class$="-guide"] b {color:#B45309}
 /* 흰 배경 강조 글씨: 흐린 금색 대신 진한 오렌지브라운 */
 .prose b, .prose strong, .prose h4 {color:#B45309}
 .prose h4{font-weight:800}
+
+/* 한글 단어 중간 끊김 방지 */
+body,.footer,.info-box{word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:779px){.fab #fabShare{width:50px;height:50px;border-radius:13px}}
