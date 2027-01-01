@@ -70,6 +70,10 @@ a{color:inherit}
 .hero p{font-size:18px;font-weight:800;line-height:1.62;color:var(--navy);margin:0 auto 20px;word-break:keep-all}
 .search-wrap{max-width:500px;margin:0 auto 16px;position:relative}
 .search-wrap input{width:100%;min-height:60px;padding:0 18px 0 52px;border-radius:16px;border:3px solid var(--blue);background:#FFF;color:var(--navy);font-family:inherit;font-size:18px;font-weight:800;outline:none;box-shadow:0 12px 26px rgba(15,23,42,.22)}
+.search-wrap input{padding-right:104px}
+.search-go{position:absolute;right:8px;top:50%;transform:translateY(-50%);height:44px;padding:0 18px;border:0;border-radius:12px;background:#2563EB;color:#FFF;font-family:inherit;font-size:16px;font-weight:900;cursor:pointer}
+.search-go:hover{background:#1D4ED8}
+.kw-label{font-size:14px;font-weight:800;color:var(--ink-2);margin:0 0 8px}
 .search-wrap svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--blue-d)}
 .trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px;font-size:15px;font-weight:900;color:var(--navy)}
 .trust-row button{font-family:inherit;font-size:15px;font-weight:900;color:var(--navy);background:#FFF;border:1.5px solid var(--line);padding:6px 14px;border-radius:999px;cursor:pointer}
@@ -185,13 +189,15 @@ a{color:inherit}
           <path d="M20 20l-3.5-3.5"></path>
         </svg>
         <input id="qInput" type="search" placeholder="예: 연봉, 대출, 결혼, 평수, 로또" autocomplete="off" enterkeyhint="search" aria-label="계산기 검색">
+        <button type="button" class="search-go" id="qGo">찾기</button>
       </div>
+      <p class="kw-label">자주 찾는 계산기 (누르면 바로 이동)</p>
       <div class="trust-row" id="kwRow">
-        <button type="button" data-kw="연봉">#연봉</button>
-        <button type="button" data-kw="결혼">#결혼비용</button>
-        <button type="button" data-kw="장기렌트">#장기렌트</button>
-        <button type="button" data-kw="개인회생">#개인회생</button>
-        <button type="button" data-kw="로또">#로또</button>
+        <button type="button" data-kw="연봉">연봉 ›</button>
+        <button type="button" data-kw="결혼">결혼비용 ›</button>
+        <button type="button" data-kw="장기렌트">장기렌트 ›</button>
+        <button type="button" data-kw="개인회생">개인회생 ›</button>
+        <button type="button" data-kw="로또">로또 ›</button>
       </div>
     </div>
     <div class="hero-visual">
@@ -384,11 +390,8 @@ qInput.addEventListener("keydown", e => {
   if (e.key !== "Enter") return;
   e.preventDefault();
   query = qInput.value; renderTools();
-  const first = document.querySelector("#toolGrid .tool-item");
-  if (first) {
-    document.getElementById("toolGrid").scrollIntoView({ behavior: "smooth", block: "start" });
-    qInput.blur();
-  }
+  qInput.blur();
+  goResults();
 });
 
 document.getElementById("fabShare").addEventListener("click", async () => {
@@ -400,9 +403,16 @@ document.getElementById("fabShare").addEventListener("click", async () => {
   } catch (err) { /* 사용자가 공유를 취소한 경우 */ }
 });
 
+/* 첫 번째 계산기 카드를 화면 정중앙으로 부드럽게 이동 (결과가 없으면 결과 영역) */
+function goResults(){
+  const target = document.querySelector("#toolGrid .tool-item") || document.getElementById("emptyMsg");
+  if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+document.getElementById("qGo").addEventListener("click", () => {
+  query = qInput.value; renderTools(); goResults();
+});
 document.querySelectorAll("#kwRow button").forEach(b => b.addEventListener("click", () => {
-  qInput.value = b.dataset.kw; query = b.dataset.kw; renderTools();
-  document.getElementById("toolGrid").scrollIntoView({ behavior: "smooth", block: "start" });
+  qInput.value = b.dataset.kw; query = b.dataset.kw; renderTools(); goResults();
 }));
 
 renderTabs();
