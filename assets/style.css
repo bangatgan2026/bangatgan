@@ -1248,3 +1248,10 @@ body,.footer,.info-box{word-break:keep-all;overflow-wrap:break-word}
 .fcols-wrap > summary::-webkit-details-marker{display:none}
 .fcols-wrap > summary::after{content:" ▾";color:#475569}
 .fcols-wrap[open] > summary::after{content:" ▴"}
+
+/* 제휴 링크 대가성 표기 (박스 상단) */
+.aff-label{font-size:13px;font-weight:700;color:#475569;margin:0 0 10px;line-height:1.5}
+/* 접기 영역 */
+details.guide-fold{margin-top:8px;border-top:1px solid var(--edge);padding-top:4px}
+details.guide-fold > summary{cursor:pointer;font-size:14px;font-weight:800;color:#0F172A;padding:10px 0;list-style:none}
+details.guide-fold > summary::-webkit-details-marker{display:none}
