@@ -150,14 +150,14 @@ table.t .c{font-size:11.5px;color:var(--dim);font-weight:500}
 .ad.wide{min-height:110px}
 
 /* ===== 푸터 ===== */
-footer{border-top:1px solid var(--edge);background:#0B0F1A;margin-top:40px}
+footer{border-top:1px solid var(--edge);background:#F1F5F9;margin-top:40px}
 .footin{max-width:1280px;margin:0 auto;padding:34px 24px 44px}
 .fcols{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-bottom:30px}
-.fcols h4{font-size:12px;font-weight:700;color:var(--ink);margin:0 0 12px}
-.fcols a{display:block;font-size:13px;color:var(--dim);text-decoration:none;padding:4px 0}
+.fcols h4{font-size:12px;font-weight:700;color:#0F172A;margin:0 0 12px}
+.fcols a{display:block;font-size:13px;color:#334155;text-decoration:none;padding:4px 0}
 .fcols a:hover{color:var(--ink2)}
-.fnote{font-size:11.5px;color:#66738A;line-height:1.85;border-top:1px solid var(--edge);padding-top:20px}
-.fnote a{color:var(--dim);margin-right:14px}
+.fnote{font-size:11.5px;color:#475569;line-height:1.85;border-top:1px solid #CBD5E1;padding-top:20px}
+.fnote a{color:#334155;margin-right:14px}
 
 /* ===== 반응형 ===== */
 @media(max-width:1180px){
@@ -167,8 +167,8 @@ footer{border-top:1px solid var(--edge);background:#0B0F1A;margin-top:40px}
 }
 @media(max-width:900px){
   .menubtn{display:flex;align-items:center;justify-content:center;margin-left:auto}
-  .gnb{position:fixed;top:var(--head-h);left:0;right:0;background:#0B0F1A;flex-direction:column;
-    border-bottom:1px solid var(--edge);padding:6px;display:none;z-index:49}
+  .gnb{position:fixed;top:var(--head-h);left:0;right:0;background:#FFFFFF;flex-direction:column;
+    border-bottom:1px solid #E2E8F0;padding:6px;display:none;z-index:49}
   .gnb.open{display:flex}
   .gnb a{height:auto;padding:13px 16px;border-bottom:none;border-radius:9px}
   .gnb a.on{background:var(--card2)}
@@ -1236,3 +1236,15 @@ section.use-absorbed b, section[class$="-guide"] b {color:#B45309}
 /* 한글 단어 중간 끊김 방지 */
 body,.footer,.info-box{word-break:keep-all;overflow-wrap:break-word}
 @media(max-width:779px){.fab #fabShare{width:50px;height:50px;border-radius:13px}}
+
+/* 모바일 메뉴: 흰 배경에서 링크 글자가 보이도록 (topbar 기본 흰 글씨 덮어쓰기) */
+@media(max-width:900px){
+  .topbar .gnb a,.topbar .gitem > .glink{color:#0F172A}
+  .topbar .gnb a.on,.topbar .gitem.on > .glink{color:#1D4ED8}
+}
+/* 하단 전체 계산기 목록: 모바일에서 접기 */
+.fcols-wrap{margin-bottom:8px}
+.fcols-wrap > summary{cursor:pointer;font-size:13px;font-weight:800;color:#0F172A;padding:8px 0 12px;list-style:none}
+.fcols-wrap > summary::-webkit-details-marker{display:none}
+.fcols-wrap > summary::after{content:" ▾";color:#475569}
+.fcols-wrap[open] > summary::after{content:" ▴"}

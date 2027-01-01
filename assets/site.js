@@ -469,7 +469,10 @@ var U = {
 
   document.body.appendChild(h(
     '<footer><div class="footin">' +
-      '<div class="fcols">' + fcols + '</div>' +
+      '<details class="fcols-wrap"' + (window.matchMedia && window.matchMedia("(min-width:901px)").matches ? ' open' : '') + '>' +
+        '<summary>전체 계산기 목록 보기</summary>' +
+        '<div class="fcols">' + fcols + '</div>' +
+      '</details>' +
       '<div class="fnote">' +
         '<a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a>' +
         '<a href="terms.html">이용약관</a><a href="contact.html">문의하기</a>' +
@@ -518,6 +521,8 @@ var U = {
           '<h3>홈 화면에 추가하기</h3>' +
           '<p>아이폰 사파리: 공유 버튼 → "홈 화면에 추가"</p>' +
           '<p>아이폰·안드로이드 네이버 앱: 메뉴 → "홈 화면에 추가"</p>' +
+          '<p>안드로이드 삼성 브라우저: 우측 하단 ≡ → 현재 페이지 추가 → "홈 화면"</p>' +
+          '<p>안드로이드 크롬: 우측 상단 ⋮ → "홈 화면에 추가"</p>' +
           '<div class="sbbtn"><button class="btn sm" id="sbClose2">닫기</button></div>' +
         '</div>';
       document.body.appendChild(box);
